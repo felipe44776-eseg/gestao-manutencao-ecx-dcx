@@ -1,0 +1,16 @@
+﻿processo;tarefa;categoria;responsável;frequência;duração (min);pessoas;HH/mês;saída / critério
+Notas do SAP;Triagem das notas da ECX/DCX e prioridade pela Tab. 7.2;Planejamento e programação;Técnico de planejamento;Diária (dias úteis);20;1;7,33;Nota classificada em até 24 h
+Carteira;Atualizar a carteira em HH e o backlog da ECX/DCX;Planejamento e programação;Técnico de planejamento;Semanal;60;1;4,00;Backlog ≤ 2 semanas
+Ordens de serviço;Planejar as OS da parada: tarefa, HH, peças, ferramentas e bloqueio de energias;Planejamento e programação;Técnico de planejamento;Semanal;120;1;8,00;OS emitidas antes da reunião semanal
+Kits;Separar os kits por OS na véspera da parada, com o almoxarifado;Planejamento e programação;Técnico de planejamento;Semanal;90;1;6,00;Kit completo junto à linha às 22:30
+Programação;Programar a parada hora a hora, com caminho crítico;Planejamento e programação;Técnico de planejamento;Semanal;60;1;4,00;Programação fechada na reunião semanal
+Troca de turno;Passar as pendências da ECX/DCX ao turno seguinte;Rotina de controle;Supervisor de produção e operador;Por turno;5;2;15,00;Pendência registrada no Smartcheck
+Reunião diária;Falhas da ECX/DCX nas últimas 24 h, notas triadas e segurança;Rotina de controle;Supervisor, técnico dono e técnico de planejamento;Diária (dias úteis);15;3;16,50;Ação e dono para cada falha macro
+Reunião semanal;"Carteira, backlog, programação e kits; avaliação da parada anterior; execução do plano e do CIL";Rotina de controle;Técnico de planejamento e supervisores;Semanal;60;4;16,00;Parada programada e aprovada
+Painel de indicadores;Atualizar DM da ECX, MTBF, MTTR, execução do plano e real × planejado;Análise de falhas e confiabilidade;Técnico de planejamento;Mensal;120;1;2,00;Painel publicado até o 3º dia útil
+Reunião mensal;Analisar o painel e as falhas recorrentes com 5 porquês;Análise de falhas e confiabilidade;Supervisor, engenharia e técnico dono;Mensal;120;3;6,00;Contramedida com prazo para cada falha recorrente
+Revisão do plano;Revisar frequências e critérios do plano pelo histórico (MTBF, MTTR);Análise de falhas e confiabilidade;Engenharia e técnico dono;Trimestral;240;2;2,67;Plano revisado no SAP
+Auditoria do CIL;Conferir na máquina a execução das tarefas autônomas e detectivas;Pessoas, custos e padrões;Supervisor de produção;Semanal;30;1;2,00;Execução do CIL ≥ 90%
+Matriz de habilidades;Atualizar o SKAP e acompanhar o OJT dos operadores;Pessoas, custos e padrões;Supervisor de produção;Mensal;60;1;1,00;Operador habilitado antes de executar
+Orçamento;"Plano anual e orçamento da manutenção; custo sobre faturamento";Pessoas, custos e padrões;Gerência e engenharia;Anual;960;2;2,67;Orçamento aprovado
+Revisão anual;Revisar o plano padronizado e as horas de treinamento;Pessoas, custos e padrões;Engenharia e supervisor de manutenção;Anual;480;2;1,33;Plano do ano seguinte aprovado

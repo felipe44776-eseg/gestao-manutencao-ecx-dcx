@@ -16,8 +16,8 @@ Toda premissa aparece no texto do relatório como premissa, com esta numeração
 | P10 | Horas de operação por ano | 8.396 h | 8.760 h − 52 paradas semanais × 7 h. |
 | P11 | Restauração inicial da ECX/DCX (investimento único) | R$ 120.000 | Kits de tulipas, placas-guia, correias, rolamentos e sensores; ≈ 1,1 mês do gasto da linha. Sem cotação: valor de ordem de grandeza. |
 | P12 | Preditiva ampliada (sensores nos motorredutores) | R$ 45.760/ano | Contrato de sensores de R$ 228.800 por 5 anos para uma linha de cervejaria (Silva, 2023). |
-| P13 | Novo cargo | 1 técnico de planejamento e confiabilidade (PCM) da linha | Faltava programação definida para o dia de PCM e o CIL era esquecido (Medeiros, 2025, p. 55); a aderência chegou a 67,69% (Gois e Ribeiro, 2022). |
-| P14 | Treinamento dos operadores | 16 operadores × 26 h; R$ 997 por pessoa/ano | 26 h/ano é a média do público operacional da Ambev em 2022; R$ 997 é o investimento médio da indústria (ABTD). |
+| P13 | Novo cargo | 1 técnico de planejamento e confiabilidade (PCM) da linha | Faltava programação definida para o dia de PCM e o LLR do operador era esquecido (CIL, na fonte; Medeiros, 2025, p. 55); a aderência chegou a 67,69% (Gois e Ribeiro, 2022). |
+| P14 | Treinamento dos operadores | 16 operadores × 26 h; R$ 997 por pessoa/ano; hora do operador com encargos | 26 h/ano é a média do público operacional da Ambev em 2022; R$ 997 é o investimento médio da indústria (ABTD). A hora do operador vale o salário médio do operador de máquina de envasar líquidos (R$ 2.318,53, CBO 7841-20, Novo CAGED) com os encargos de mensalista do SINAPI-MG (73,83%), sobre 220 h pagas. |
 | P15 | Redução do gasto corretivo no regime | −30% da parcela corretiva a partir do ano 2 | Coerente com a meta de −40% nas falhas da ECX/DCX, aplicada com desconto sobre toda a linha. |
 | P16 | Horas produtivas de um técnico | 187 h/mês | 220 h pagas × 85% de tempo produtivo (deslocamentos, reuniões, treinamentos). |
 | P17 | Preço-hora do terceiro | fator K 2,38 × salário-hora do técnico | Método TCU de formação de preço de serviço (encargos de MG), nota 06. |

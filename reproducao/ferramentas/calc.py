@@ -86,6 +86,7 @@ BENCH = {
     "cintra_mttr": ((26.82, 15.72), "MTTR antes → depois, linha de refrigerante PET (min)", "Cintra (2023)"),
     "sal_tecnico": (3677.85, "salário médio, técnico de manutenção industrial CBO 3131-20 (R$/mês)", "Portal Salário / Novo CAGED (2026)"),
     "sal_mecanico": (3169.62, "salário médio, mecânico de manutenção CBO 9113-05 (R$/mês)", "Portal Salário / Novo CAGED (2026)"),
+    "sal_operador": (2318.53, "salário médio, operador de máquina de envasar líquidos CBO 7841-20 (R$/mês)", "Portal Salário / Novo CAGED (atualizado em 03/12/2026)"),
     "sal_eletricista": (3088.60, "salário médio, eletricista de manutenção CBO 9511-05 (R$/mês)", "Portal Salário / Novo CAGED (2026)"),
     "encargos_mensalista": (73.83, "encargos sociais sobre salário, mensalista, MG, sem desoneração (%)", "CAIXA, SINAPI, Apêndice 13 (2026)"),
     "fator_k": (2.38, "fator K de preço de serviço terceirizado (encargos MG)", "método TCU, adaptado (nota 06)"),
@@ -108,8 +109,8 @@ PREMISSAS = [
     ("P10", "Horas de operação por ano", "8.396 h", "8.760 h − 52 paradas semanais × 7 h."),
     ("P11", "Restauração inicial da ECX/DCX (investimento único)", "R$ 120.000", "Kits de tulipas, placas-guia, correias, rolamentos e sensores; ≈ 1,1 mês do gasto da linha. Sem cotação: valor de ordem de grandeza."),
     ("P12", "Preditiva ampliada (sensores nos motorredutores)", "R$ 45.760/ano", "Contrato de sensores de R$ 228.800 por 5 anos para uma linha de cervejaria (Silva, 2023)."),
-    ("P13", "Novo cargo", "1 técnico de planejamento e confiabilidade (PCM) da linha", "Faltava programação definida para o dia de PCM e o CIL era esquecido (Medeiros, 2025, p. 55); a aderência chegou a 67,69% (Gois e Ribeiro, 2022)."),
-    ("P14", "Treinamento dos operadores", "16 operadores × 26 h; R$ 997 por pessoa/ano", "26 h/ano é a média do público operacional da Ambev em 2022; R$ 997 é o investimento médio da indústria (ABTD)."),
+    ("P13", "Novo cargo", "1 técnico de planejamento e confiabilidade (PCM) da linha", "Faltava programação definida para o dia de PCM e o LLR do operador era esquecido (CIL, na fonte; Medeiros, 2025, p. 55); a aderência chegou a 67,69% (Gois e Ribeiro, 2022)."),
+    ("P14", "Treinamento dos operadores", "16 operadores × 26 h; R$ 997 por pessoa/ano; hora do operador com encargos", "26 h/ano é a média do público operacional da Ambev em 2022; R$ 997 é o investimento médio da indústria (ABTD). A hora do operador vale o salário médio do operador de máquina de envasar líquidos (R$ 2.318,53, CBO 7841-20, Novo CAGED) com os encargos de mensalista do SINAPI-MG (73,83%), sobre 220 h pagas."),
     ("P15", "Redução do gasto corretivo no regime", "−30% da parcela corretiva a partir do ano 2", "Coerente com a meta de −40% nas falhas da ECX/DCX, aplicada com desconto sobre toda a linha."),
     ("P16", "Horas produtivas de um técnico", "187 h/mês", "220 h pagas × 85% de tempo produtivo (deslocamentos, reuniões, treinamentos)."),
     ("P17", "Preço-hora do terceiro", "fator K 2,38 × salário-hora do técnico", "Método TCU de formação de preço de serviço (encargos de MG), nota 06."),
@@ -215,6 +216,21 @@ R["plano"] = {"tarefas": len(PLANO), "hh_mes": {k: round(v, 1) for k, v in hh.it
               "fte_manutencao_ecx_dcx_meta": round((hh["Manutenção"] + hh_corretiva_meta) / h_prod, 2),
               "hh_operador_por_operador_mes": round(hh["Operador"] / DADOS["operadores_linha"][0], 1),
               "por_tipo": {t: sum(1 for p in PLANO if p[2] == t) for t in ("Autônoma", "Detectiva", "Preventiva", "Preditiva")}}
+# resumo por tipo de manutenção (slide-resumo do plano): tarefas, quem executa, frequências e HH/mês (ECX+DCX)
+_tipos = {}
+for comp, tarefa, tipo, resp, freq, vezes, mi, pes, crit in PLANO:
+    d = _tipos.setdefault(tipo, {"tarefas": 0, "responsavel": resp, "frequencias": [], "hh_mes": 0.0})
+    d["tarefas"] += 1
+    d["hh_mes"] += vezes * mi * pes / 60 * 2
+    if freq not in d["frequencias"]:
+        d["frequencias"].append(freq)
+for d in _tipos.values():
+    d["hh_mes"] = round(d["hh_mes"], 1)
+R["plano"]["hh_mes_por_tipo"] = _tipos
+R["plano"]["hh_planejado_total"] = round(sum(hh.values()), 1)
+R["plano"]["corretiva"] = {"responsavel": "Manutenção (operador abre a nota no SAP)", "frequencia": "Quando falha",
+                           "hh_mes_atual": round(hh_corretiva, 1), "hh_mes_meta": round(hh_corretiva_meta, 1),
+                           "base": "falhas macro ECX+DCX/mês × MTTR da linha (Medeiros, 2025, p. 51–53, 67–69); meta −40% (P08)"}
 
 # ---------------------------------------------------------------- 4. Criticidade (Tab. 7.1 e 7.2 do professor)
 t71 = {"Importância estratégica (40)": (40, 0.8, "um pouco menor: linha de retornáveis, uma de cinco"),
@@ -255,7 +271,7 @@ R["criticidade"] = {"tab71_pontos": p71, "tab71_classe": cls71,
 GUT = [
     ("Disponibilidade da ECX/DCX de 45–55% (pior posto da linha)", 5, 5, 4, "Medeiros (2025), p. 51–53"),
     ("Aderência ao plano de manutenção de 67,69% (95 ordens pendentes)", 4, 4, 4, "Gois e Ribeiro (2022), p. 26"),
-    ("Parada semanal sem programação definida; CIL esquecido", 4, 4, 3, "Medeiros (2025), p. 55"),
+    ("Parada semanal sem programação definida; LLR esquecido", 4, 4, 3, "Medeiros (2025), p. 55, que chama o LLR de CIL"),
     ("OS corretivas crescentes: 612 (2018) → 996 (2021)", 4, 3, 4, "Gois e Ribeiro (2022), p. 23"),
     ("Orçamento de jan/22 estourado em 35,7% na linha", 3, 4, 3, "Gois e Ribeiro (2022), p. 27"),
     ("MTTR da linha piorou: 23,8 → 26,4 min", 3, 3, 3, "Medeiros (2025), p. 54, 69"),
@@ -377,6 +393,69 @@ salvar_csv("treinamento_operadores.csv", TREIN, ["módulo", "conteúdo", "horas"
 R["treinamento"] = {"modulos": len(TREIN), "horas_por_operador": h_trein, "operadores": DADOS["operadores_linha"][0],
                     "horas_totais": h_trein * DADOS["operadores_linha"][0], "custo_ano": 16 * BENCH["trein_abtd_rs"][0],
                     "comparador": "Ambev 2022: 26 h/ano no operacional; ABTD: 24 h/ano na indústria"}
+
+# ---------------------------------------------------------------- 10b. Quanto custa a manutenção autônoma (treinamento + rotina)
+custo_op_mes = BENCH["sal_operador"][0] * enc
+custo_op_h = custo_op_mes / 220  # hora paga: treinamento e rotina acontecem dentro da jornada
+_tr = R["treinamento"]
+_h_trein = _tr["horas_totais"]
+_rot_hh_mes = R["plano"]["hh_mes"]["Operador"]
+_hp25, _hp100 = R["economia"]["hora_parada_valorada"]["25%"], R["economia"]["hora_parada_margem_teorica"]
+_trein_total = _h_trein * custo_op_h + _tr["custo_ano"]
+_rot_ano = _rot_hh_mes * 12 * custo_op_h
+_corr_lib = (R["plano"]["hh_corretiva_mes_atual"] - R["plano"]["hh_corretiva_mes_meta"]) * 12
+R["custo_ma"] = {
+    "custo_mensal_operador": round(custo_op_mes, 2), "custo_hora_operador": round(custo_op_h, 2),
+    "treinamento_horas": _h_trein, "treinamento_custo_horas": round(_h_trein * custo_op_h),
+    "treinamento_investimento_direto": _tr["custo_ano"], "treinamento_total": round(_trein_total),
+    "rotina_hh_mes": _rot_hh_mes, "rotina_h_por_operador_mes": R["plano"]["hh_operador_por_operador_mes"],
+    "rotina_hh_ano": round(_rot_hh_mes * 12), "rotina_custo_ano": round(_rot_ano),
+    "total_ano1": round(_trein_total + _rot_ano),
+    "treinamento_em_horas_de_parada_25pct": round(_trein_total / _hp25, 2),
+    "treinamento_em_minutos_de_parada_100pct": round(_trein_total / _hp100 * 60),
+    "total_ano1_em_horas_de_parada_25pct": round((_trein_total + _rot_ano) / _hp25, 2),
+    "corretiva_liberada_hh_ano": round(_corr_lib), "corretiva_liberada_rs_ano": round(_corr_lib * custo_h_proprio),
+    "nota": "A rotina usa o tempo dos operadores que já estão na linha (sem contratação); o investimento direto do treinamento já está no orçamento do ano 1. A corretiva liberada é efeito do programa inteiro (meta −40% de falhas, P08), não só da autônoma.",
+}
+
+# ---------------------------------------------------------------- 10c. Tarefas da gestão (plano de gestão da ECX/DCX)
+# (processo, tarefa, categoria, responsável, frequência, vezes/mês, duração min, pessoas, saída/critério)
+# Base: ritos e blocos do sistema de controle da seção 4.4.1 (aula 11); durações = proposta do grupo.
+GESTAO = [
+    ("Notas do SAP", "Triagem das notas da ECX/DCX e prioridade pela Tab. 7.2", "Planejamento e programação", "Técnico de planejamento", "Diária (dias úteis)", 22, 20, 1, "Nota classificada em até 24 h"),
+    ("Carteira", "Atualizar a carteira em HH e o backlog da ECX/DCX", "Planejamento e programação", "Técnico de planejamento", "Semanal", 4, 60, 1, "Backlog ≤ 2 semanas"),
+    ("Ordens de serviço", "Planejar as OS da parada: tarefa, HH, peças, ferramentas e bloqueio de energias", "Planejamento e programação", "Técnico de planejamento", "Semanal", 4, 120, 1, "OS emitidas antes da reunião semanal"),
+    ("Kits", "Separar os kits por OS na véspera da parada, com o almoxarifado", "Planejamento e programação", "Técnico de planejamento", "Semanal", 4, 90, 1, "Kit completo junto à linha às 22:30"),
+    ("Programação", "Programar a parada hora a hora, com caminho crítico", "Planejamento e programação", "Técnico de planejamento", "Semanal", 4, 60, 1, "Programação fechada na reunião semanal"),
+    ("Troca de turno", "Passar as pendências da ECX/DCX ao turno seguinte", "Rotina de controle", "Supervisor de produção e operador", "Por turno", 90, 5, 2, "Pendência registrada no Smartcheck"),
+    ("Reunião diária", "Falhas da ECX/DCX nas últimas 24 h, notas triadas e segurança", "Rotina de controle", "Supervisor, técnico dono e técnico de planejamento", "Diária (dias úteis)", 22, 15, 3, "Ação e dono para cada falha macro"),
+    ("Reunião semanal", "Carteira, backlog, programação e kits; avaliação da parada anterior; execução do plano e do CIL", "Rotina de controle", "Técnico de planejamento e supervisores", "Semanal", 4, 60, 4, "Parada programada e aprovada"),
+    ("Painel de indicadores", "Atualizar DM da ECX, MTBF, MTTR, execução do plano e real × planejado", "Análise de falhas e confiabilidade", "Técnico de planejamento", "Mensal", 1, 120, 1, "Painel publicado até o 3º dia útil"),
+    ("Reunião mensal", "Analisar o painel e as falhas recorrentes com 5 porquês", "Análise de falhas e confiabilidade", "Supervisor, engenharia e técnico dono", "Mensal", 1, 120, 3, "Contramedida com prazo para cada falha recorrente"),
+    ("Revisão do plano", "Revisar frequências e critérios do plano pelo histórico (MTBF, MTTR)", "Análise de falhas e confiabilidade", "Engenharia e técnico dono", "Trimestral", 1 / 3, 240, 2, "Plano revisado no SAP"),
+    ("Auditoria do CIL", "Conferir na máquina a execução das tarefas autônomas e detectivas", "Pessoas, custos e padrões", "Supervisor de produção", "Semanal", 4, 30, 1, "Execução do CIL ≥ 90%"),
+    ("Matriz de habilidades", "Atualizar o SKAP e acompanhar o OJT dos operadores", "Pessoas, custos e padrões", "Supervisor de produção", "Mensal", 1, 60, 1, "Operador habilitado antes de executar"),
+    ("Orçamento", "Plano anual e orçamento da manutenção; custo sobre faturamento", "Pessoas, custos e padrões", "Gerência e engenharia", "Anual", 1 / 12, 960, 2, "Orçamento aprovado"),
+    ("Revisão anual", "Revisar o plano padronizado e as horas de treinamento", "Pessoas, custos e padrões", "Engenharia e supervisor de manutenção", "Anual", 1 / 12, 480, 2, "Plano do ano seguinte aprovado"),
+]
+linhas_g2, cat_g = [], {}
+for proc, tarefa, cat, resp, freq, vezes, mi, pes, saida in GESTAO:
+    h = vezes * mi * pes / 60
+    linhas_g2.append((proc, tarefa, cat, resp, freq, mi, pes, round(h, 2), saida))
+    d = cat_g.setdefault(cat, {"tarefas": 0, "hh_mes": 0.0, "frequencias": [], "responsaveis": []})
+    d["tarefas"] += 1; d["hh_mes"] += h
+    if freq not in d["frequencias"]: d["frequencias"].append(freq)
+    if resp not in d["responsaveis"]: d["responsaveis"].append(resp)
+for d in cat_g.values():
+    d["hh_mes"] = round(d["hh_mes"], 1)
+salvar_csv("plano_gestao_ecx_dcx.csv", linhas_g2,
+           ["processo", "tarefa", "categoria", "responsável", "frequência", "duração (min)", "pessoas", "HH/mês", "saída / critério"])
+_hh_plan = sum(vezes * mi * pes / 60 for proc, t, c, resp, f, vezes, mi, pes, sd in GESTAO if "planejamento" in resp.lower() and resp.lower().startswith("técnico de planejamento") and pes == 1)
+_hh_plan += 22 * 15 / 60 + 4 * 60 / 60  # participação do técnico de planejamento nas reuniões diária e semanal
+R["gestao"] = {"tarefas": len(GESTAO), "hh_mes_total": round(sum(l[7] for l in linhas_g2), 1), "por_categoria": cat_g,
+               "hh_tecnico_planejamento_mes": round(_hh_plan, 1),
+               "pct_tecnico_planejamento": round(_hh_plan / h_prod * 100),
+               "base": "ritos e blocos do sistema de controle (seção 4.4.1; Macarrão Junior, 2026, aula 11, slide 4); durações propostas pelo grupo"}
 
 # ---------------------------------------------------------------- GRÁFICOS
 def fig(w=10, h=5.2):
