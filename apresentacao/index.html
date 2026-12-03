@@ -51,6 +51,18 @@ button{font-family:inherit;cursor:pointer}
 .yt-f{font-size:11.5px;color:var(--graf2);line-height:1.4;width:720px}
 .yt-f a{display:inline-block;font-weight:700;color:var(--mar);text-decoration:none;border:1.5px solid var(--tur);border-radius:100px;padding:3px 12px;margin-right:6px}
 .yt-f a:hover{background:var(--tur);color:#fff}
+.vin.pub iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.vin-ph{position:absolute;inset:0;background:var(--mar)}
+.vin-ph .esq{position:absolute;left:0;top:0;width:768px;height:432px;opacity:.35}
+.vin-ph .esq *{fill:none!important;stroke:var(--tur2)!important;stroke-width:1.4!important}
+.vin-ph .esq .bg,.vin-ph .esq text,.vin-ph .esq .ld{display:none}
+.vin-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#fff;text-align:center}
+.vin-c b{font-size:20px}
+.vin-c span:last-child{font-size:13px;color:#cfd6df}
+.vplay-i{width:112px;height:112px;border-radius:50%;border:4px solid #fff;background:rgba(8,34,61,.82);color:var(--amb);display:flex;align-items:center;justify-content:center;padding-left:8px;margin-bottom:8px}
+.vplay-i svg{width:56px;height:56px}
+.yt-a{display:inline-block;font-weight:700;color:var(--mar);text-decoration:none;border:1.5px solid var(--tur);border-radius:100px;padding:2px 10px;margin-right:4px}
+.yt-a:hover{background:var(--tur);color:#fff}
 
 /* ---------- geometria do slide ---------- */
 #stage{width:var(--slide-w);height:var(--slide-h);position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:center center}
@@ -85,13 +97,54 @@ h3.h3{font-size:18px}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
 .big-n{font-size:96px;font-weight:700;color:var(--mar);line-height:1}
 .big-l{font-size:15px;margin:6px 0 14px;line-height:1.4}
-.roteiro{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.roteiro div{background:var(--mar);color:#fff;border-radius:100px;padding:9px 14px;font-size:13px;text-align:center}
-.roteiro b{color:var(--amb)}
 .dd{display:inline-block;margin-top:6px;background:#fff;border:2px solid var(--tur);color:var(--mar);font-weight:700;font-size:13px;border-radius:100px;padding:7px 14px}
 .dd:hover,.back:hover,.btn-mapa:hover{background:var(--tur);color:#fff}
 .back{position:absolute;right:0;top:-84px;background:#fff;border:2px solid var(--mar);color:var(--mar);font-weight:700;font-size:13px;border-radius:100px;padding:6px 14px;z-index:2}
 .callout{font-size:13.5px;line-height:1.4;background:#FFF6E0;border-left:4px solid var(--amb);padding:8px 12px;border-radius:0 8px 8px 0;margin-top:8px}
+
+/* ---------- s02 escopo e fontes ---------- */
+.s-escopo .title{font-size:24px;white-space:nowrap}
+.esc{display:flex;gap:30px}
+.esc-l{width:600px;flex:none}
+.esc-r{flex:1}
+.fun{display:flex;flex-direction:column;align-items:center;gap:6px}
+.fn{display:flex;align-items:center;gap:12px;height:126px;padding:0 46px 0 40px;clip-path:polygon(0 0,100% 0,calc(100% - 30px) 100%,30px 100%)}
+.fn.f1{width:600px;background:var(--mar);color:#fff}
+.fn.f2{width:540px;background:#CDEFF3;color:var(--mar)}
+.fn.f3{width:480px;background:var(--amb);color:var(--mar)}
+.fn-n{font-size:42px;font-weight:700;min-width:84px;text-align:right;line-height:1;flex:none}
+.f1 .fn-n{color:var(--amb)}
+.fn-t{display:flex;flex-direction:column;gap:2px;font-size:13.5px;line-height:1.3}
+.fn-t b{font-size:16px}
+.fn-t em{font-style:normal;font-size:11px;opacity:.85;margin-top:3px}
+.fo{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:11px 12px;border-top:1px solid var(--borda);font-size:14px;line-height:1.4}
+.fo-k{font-weight:700;color:var(--mar);font-size:15px}
+.fo-m{display:block;font-size:12.5px;color:var(--graf2);margin-bottom:3px}
+.fo.tcc{background:#E6F6F8;border-top:0;border-left:4px solid var(--tur);border-radius:0 12px 12px 0;margin-bottom:8px}
+.faixa{position:absolute;left:0;right:0;bottom:0;background:var(--mar);color:#fff;border-radius:14px;padding:10px 18px;font-size:13.5px;line-height:1.45}
+.faixa b{color:var(--amb)}
+.faixa i{font-style:normal;color:var(--tur2);margin:0 3px}
+
+/* ---------- s03 a máquina ---------- */
+.s3{display:flex;gap:24px}
+.s3-l{width:768px;flex:none}
+.s3-r{flex:1;display:flex;flex-direction:column;gap:10px}
+.vin{position:relative;width:768px;height:432px;border-radius:16px;overflow:hidden;background:#0F1322 center/cover no-repeat}
+.vin video{display:none;width:100%;height:100%;background:#000}
+.vin.started video{display:block}
+.vplay{position:absolute;left:50%;top:50%;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;border:4px solid #fff;background:rgba(8,34,61,.82);color:var(--amb);display:flex;align-items:center;justify-content:center;padding:0 0 0 8px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.vplay svg{width:56px;height:56px}
+.vplay:hover{background:var(--tur);color:#fff}
+.vin.playing .vplay{display:none}
+.fx{background:var(--gelo);border:1px solid var(--borda);border-radius:16px;padding:12px 14px}
+.fx-h{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--mar);margin-bottom:7px}
+.fx-tag{background:var(--mar);color:#fff;border-radius:100px;padding:2px 10px;font-size:13.5px}
+.fx.ecx .fx-tag{background:var(--amb);color:var(--mar)}
+.fx-s{margin:0;padding:0;list-style:none;counter-reset:fx}
+.fx-s li{counter-increment:fx;position:relative;padding:4px 0 4px 30px;font-size:14.5px;line-height:1.35}
+.fx-s li::before{content:counter(fx);position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--mar);color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.fx.ecx .fx-s li::before{background:var(--amb);color:var(--mar)}
+.fx-x{font-size:13.5px;color:var(--mar);background:#E6F6F8;border-left:3px solid var(--tur);padding:7px 10px;border-radius:0 8px 8px 0}
 
 /* ---------- capa ---------- */
 .capa{background:var(--mar)}
@@ -489,53 +542,93 @@ body.shot .hs .hs-n{animation:none}
   <div class="capa-aviso">Trabalho acadêmico &mdash; estudo de caso documental baseado em fontes públicas; sem vínculo com a Ambev.</div><a class="capa-site no-print" href="../index.html">&larr; site do trabalho</a>
   <aside class="notes"><p class="nt-t"><b>Tempo: 0:30</b> (acumulado 0:30 de 15:00)</p><p>Olá a todos. Vamos apresentar um programa de confiabilidade para a encaixotadora e a desencaixotadora (ECX/DCX) de uma linha de cerveja em garrafa retornável da Ambev em Uberlândia. É um estudo de caso documental: trabalhamos com duas pesquisas publicadas sobre a unidade, sem visita à empresa.</p></aside>
 </section>
-<section class="slide " id="s02" data-num="2">
-  <header class="hd"><div class="eyebrow">Caso e método</div><h2 class="title">Estudo de caso documental: duas fontes da mesma unidade, sem visita</h2></header>
+<section class="slide s-escopo" id="s02" data-num="2">
+  <header class="hd"><div class="eyebrow">Escopo e fontes</div><h2 class="title">Escopo: a manutenção da encaixotadora/desencaixotadora (ECX/DCX) da Ambev Uberlândia-MG</h2></header>
   <div class="body">
-<div class="g3">
-  <div class="col">
-    <h3 class="h3">Fontes do caso</h3>
-    <div class="card">
-      <div class="card-t">Gois e Ribeiro (2022)</div>
-      <div class="card-s">TCC, UFU &middot; Cervejaria Ambev Uberlândia</div>
-      <p><b>L501</b>, garrafa retornável de 1 L &middot; <b>2018&ndash;2022</b><br>planos no SAP, OS corretivas, execução do plano, orçamento</p>
+<div class="esc">
+  <div class="esc-l">
+    <div class="h4">Da planta ao equipamento-foco</div>
+    <div class="fun">
+      <div class="fn f1"><div class="fn-n">5</div><div class="fn-t"><b>Cervejaria Ambev em Uberlândia-MG</b><span>linhas de envase</span>
+        <em>Gois e Ribeiro (2022, p. 1); Medeiros (2025, p. 45)</em></div></div>
+      <div class="fn f2"><div class="fn-n">10</div><div class="fn-t"><b>Linha de garrafa retornável</b><span>máquinas, analisadas por inteiro no diagnóstico: disponibilidade, Pareto, Tab. 7.1 e 7.2</span>
+        <em>Linha 101 (Medeiros, 2025, p. 47, Fig. 8)</em></div></div>
+      <div class="fn f3"><div class="fn-n">38%</div><div class="fn-t"><b>Posto ECX/DCX: foco da proposta</b><span>das falhas da linha (set/24) e grau I de criticidade</span>
+        <em>Medeiros (2025, p. 51); Tab. 7.2 do grupo</em></div></div>
     </div>
-    <div class="card">
-      <div class="card-t">Medeiros (2025)</div>
-      <div class="card-s">TCC, UFU &middot; empresa anonimizada</div>
-      <p><b>Linha 101 da mesma unidade</b>, retornável &middot; <b>2024&ndash;2025</b><br>falhas e disponibilidade por máquina, manutenção autônoma, parada semanal</p>
-    </div>
-    <div class="aviso">L501 &harr; Linha 101: correspondência <b>provável, não afirmada</b>. Cada número aparece com a sua linha e o seu período.</div>
   </div>
-  <div class="col">
-    <h3 class="h3">Comparadores externos</h3>
-    <ul class="lst">
-      <li><b>ABRAMAN</b> (2011, 2013, 2017): custo/faturamento, Hh por tipo, disponibilidade</li>
-      <li><b>Ambev, Form 20-F</b>: receita e custo por hL &rarr; valor da hora parada</li>
-      <li><b>Novo CAGED</b> (salários) e <b>SINAPI-MG</b> (encargos)</li>
-      <li><b>TCU/TRF2</b>: fator K do preço terceirizado</li>
-      <li><b>Santos (2008)</b>, <b>Cintra (2023)</b>, <b>Silva (2023)</b>: OEE, MTBF/MTTR, preditiva em envase</li>
-      <li><b>Ambev ESG 2022</b> e <b>ABTD</b>: horas e custo de treinamento</li>
-    </ul>
-  </div>
-  <div class="col">
-    <h3 class="h3">Premissas</h3>
-    <div class="big-n">18</div>
-    <p class="big-l">premissas declaradas (P01&ndash;P18), citadas pelo ID onde o número depende delas</p>
-    <div class="aviso">Nenhuma fonte mede satisfação: ela é <b>inferida</b> de indicadores (P18).</div>
+  <div class="esc-r">
+    <div class="h4">De onde vêm as informações</div>
+    <div class="fo tcc"><div class="fo-k">Gois e Ribeiro (2022)</div><div class="fo-v"><span class=fo-m>TCC, UFU &middot; <b>L501</b> &middot; 2018&ndash;2022</span><b>Daqui saem:</b> orçamento, planos no SAP, execução do plano e OS corretivas</div></div><div class="fo tcc"><div class="fo-k">Medeiros (2025)</div><div class="fo-v"><span class=fo-m>TCC, UFU (empresa não nomeada) &middot; <b>Linha 101</b> &middot; 2024&ndash;2025</span><b>Daqui saem:</b> falhas e disponibilidade por máquina, manutenção autônoma e parada semanal</div></div><div class="fo "><div class="fo-k">Comparadores públicos</div><div class="fo-v">ABRAMAN, relatórios da Ambev (ESG, 20-F), Novo CAGED, SINAPI, fator K do TCU</div></div><div class="fo "><div class="fo-k">Conceitos</div><div class="fo-v">aulas 01&ndash;14 (Macarrão Junior, 2026)</div></div><div class="fo "><div class="fo-k">Vídeos</div><div class="fo-v">treinamento técnico da Ambev (outra unidade, ilustrativos)</div></div>
   </div>
 </div>
-<div class="roteiro">
-  <div><b>T1</b> empresa e processo &middot; slides 3&ndash;6</div>
-  <div><b>T2</b> gestão, preventiva, qualidade &middot; 7&ndash;8</div>
-  <div><b>T3</b> TPM, pessoal, orçamento &middot; 9&ndash;11</div>
-  <div><b>T4</b> controle, parada, treinamento &middot; 12&ndash;14</div>
-</div></div>
-  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 1, 18&ndash;19); Medeiros (2025, p. 45&ndash;46); comparadores e premissas: apêndice B do relatório.</div><div class="pg">2</div><span class="logo"></span></footer>
+<div class="faixa"><b>Estudo de caso documental:</b> sem visita <i>&middot;</i> cada dado com fonte e página <i>&middot;</i> estimativas como premissas (P01&ndash;P18) <i>&middot;</i> L501 e Linha 101 são da mesma planta, mas as fontes não afirmam que sejam a mesma linha</div></div>
+  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 1, 18&ndash;19); Medeiros (2025, p. 45&ndash;47, 51); Tab. 7.1 e 7.2 do grupo; comparadores e premissas: apêndice B do relatório.</div><div class="pg">2</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 1:20 de 15:00)</p><p>Usamos duas fontes da mesma unidade: Gois e Ribeiro (2022), sobre a L501, e Medeiros (2025), sobre a Linha 101. A correspondência entre as duas linhas é provável, mas nenhuma fonte a afirma; por isso cada número aparece com a sua linha e o seu período. Onde faltou dado, declaramos premissa (são 18), e cada cálculo traz um comparador externo.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 1:20 de 15:00)</p><p>Analisamos a linha inteira para decidir onde agir; a proposta se concentra na ECX/DCX, que responde por 38% das falhas da linha. Gois e Ribeiro (2022) estudaram a L501 entre 2018 e 2022: daí vêm o orçamento, os planos no SAP, a execução do plano e as OS corretivas. Medeiros (2025) estudou a Linha 101 da mesma unidade em 2024 e 2025: daí vêm as falhas e a disponibilidade por máquina, a manutenção autônoma e a parada semanal. As duas linhas são da mesma planta, mas nenhuma fonte afirma que sejam a mesma linha; por isso cada número aparece com a sua linha e o seu período. Custos e referências vêm de comparadores públicos (ABRAMAN, relatórios da Ambev, CAGED, SINAPI, fator K do TCU); os conceitos, das aulas; os vídeos são do treinamento técnico da Ambev, gravados em outra unidade. Onde faltou dado, declaramos premissa: são 18.</p></aside>
 </section>
-<section class="slide s-mapa" id="s03" data-num="3">
+<section class="slide s-maq" id="s03" data-num="3">
+  <header class="hd"><div class="eyebrow">T1 &middot; Processo do equipamento-foco</div><h2 class="title">A máquina: como a ECX/DCX funciona</h2></header>
+  <div class="body">
+<div class="s3">
+  <div class="s3-l">
+    <div class="vin pub" data-yt="https://www.youtube-nocookie.com/embed/6e-hDKcO1i8?start=199&amp;end=253&amp;rel=0"><div class="vin-ph"><svg class="esq" viewBox="0 0 768 432" width="768" height="432" role="img" aria-label="Esquema ilustrativo de encaixotadora/desencaixotadora de cabeçote com tulipas">
+<rect class="bg" x="0" y="0" width="768" height="432" rx="16"/>
+<line class="fl" x1="12" y1="408" x2="756" y2="408"/>
+<path class="cb" d="M692 96 V52 H608"/>
+<rect class="st" x="168" y="40" width="14" height="368"/><rect class="st" x="586" y="40" width="14" height="368"/>
+<rect class="st" x="160" y="40" width="448" height="24" rx="3"/>
+<text class="lb" x="384" y="30" text-anchor="middle">pórtico</text>
+<rect class="mo" x="520" y="16" width="34" height="24" rx="5"/><rect class="mo" x="554" y="20" width="26" height="20" rx="2"/>
+<text class="lb" x="512" y="32" text-anchor="end">motorredutor</text>
+<rect class="st" x="324" y="64" width="120" height="12" rx="2"/>
+<line class="rod" x1="352" y1="76" x2="352" y2="112"/><line class="rod" x1="416" y1="76" x2="416" y2="112"/>
+<path class="ar2" d="M226 96 H300 M226 96 l7 -4 M226 96 l7 4 M300 96 l-7 -4 M300 96 l-7 4"/>
+<text class="lb sm" x="263" y="88" text-anchor="middle">vai e vem</text>
+<rect class="hd" x="294" y="112" width="180" height="28" rx="4"/>
+<rect class="pg" x="286" y="140" width="196" height="8" rx="2"/><path class="tu" d="M306 148 L322 148 L326 176 L302 176 Z"/><path class="tu" d="M334 148 L350 148 L354 176 L330 176 Z"/><path class="tu" d="M362 148 L378 148 L382 176 L358 176 Z"/><path class="tu" d="M390 148 L406 148 L410 176 L386 176 Z"/><path class="tu" d="M418 148 L434 148 L438 176 L414 176 Z"/><path class="tu" d="M446 148 L462 148 L466 176 L442 176 Z"/>
+<text class="lb" x="282" y="130" text-anchor="end">cabeçote</text>
+<text class="lb" x="278" y="158" text-anchor="end">placas-guia</text><text class="lb" x="278" y="172" text-anchor="end">e tulipas</text>
+<rect class="st" x="20" y="296" width="282" height="10" rx="2"/>
+<rect class="st" x="34" y="306" width="8" height="102"/><rect class="st" x="280" y="306" width="8" height="102"/>
+<g transform="translate(40 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(60 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(80 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(100 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(120 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(140 296)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g><g transform="translate(172 289) rotate(90)"><rect class="bt" x="-7" y="-30" width="14" height="30" rx="3"/><path class="bt" d="M-7 -30 Q-7 -40 -3 -44 L-3 -54 L3 -54 L3 -44 Q7 -40 7 -30 Z"/><rect class="cap" x="-4" y="-57" width="8" height="4" rx="1"/></g>
+<path class="ca" d="M236 296 l4 -6 l3 6 z M244 296 l5 -4 l1 4 z M252 296 l3 -5 l3 5 z"/>
+<line class="rl" x1="24" y1="272" x2="300" y2="272"/><line class="rl" x1="24" y1="286" x2="300" y2="286"/>
+<text class="lb b" x="24" y="226">mesa e guias de garrafas</text>
+<path class="ld" d="M70 324 V286 M204 271 V282"/>
+<rect class="bl" x="326" y="352" width="426" height="12" rx="6"/><circle class="ro" cx="338" cy="358" r="4"/><circle class="ro" cx="366" cy="358" r="4"/><circle class="ro" cx="394" cy="358" r="4"/><circle class="ro" cx="422" cy="358" r="4"/><circle class="ro" cx="450" cy="358" r="4"/><circle class="ro" cx="478" cy="358" r="4"/><circle class="ro" cx="506" cy="358" r="4"/><circle class="ro" cx="534" cy="358" r="4"/><circle class="ro" cx="562" cy="358" r="4"/><circle class="ro" cx="590" cy="358" r="4"/><circle class="ro" cx="618" cy="358" r="4"/><circle class="ro" cx="646" cy="358" r="4"/><circle class="ro" cx="674" cy="358" r="4"/><circle class="ro" cx="702" cy="358" r="4"/><circle class="ro" cx="730" cy="358" r="4"/>
+<rect class="st" x="340" y="364" width="8" height="44"/><rect class="st" x="734" y="364" width="8" height="44"/>
+<rect class="cr" x="346" y="318" width="90" height="34" rx="3"/><rect class="slot" x="381" y="327" width="20" height="6" rx="3"/><rect class="cr" x="456" y="318" width="90" height="34" rx="3"/><rect class="slot" x="491" y="327" width="20" height="6" rx="3"/><rect class="bt" x="465" y="308" width="8" height="10" rx="1"/><rect class="bt" x="481" y="308" width="8" height="10" rx="1"/><rect class="bt" x="497" y="308" width="8" height="10" rx="1"/><rect class="bt" x="513" y="308" width="8" height="10" rx="1"/><rect class="bt" x="529" y="308" width="8" height="10" rx="1"/><rect class="cr" x="620" y="318" width="90" height="34" rx="3"/><rect class="slot" x="655" y="327" width="20" height="6" rx="3"/><rect class="bt" x="629" y="308" width="8" height="10" rx="1"/><rect class="bt" x="645" y="308" width="8" height="10" rx="1"/><rect class="bt" x="661" y="308" width="8" height="10" rx="1"/><rect class="bt" x="677" y="308" width="8" height="10" rx="1"/><rect class="bt" x="693" y="308" width="8" height="10" rx="1"/>
+<text class="lb b" x="540" y="394" text-anchor="middle">transportador de caixas (engradados)</text>
+<rect class="st" x="452" y="270" width="134" height="8" rx="2"/><rect class="sn" x="463" y="278" width="14" height="12" rx="2"/><line class="bm" x1="470" y1="290" x2="470" y2="306"/><rect class="sn" x="493" y="278" width="14" height="12" rx="2"/><line class="bm" x1="500" y1="290" x2="500" y2="306"/><rect class="sn" x="523" y="278" width="14" height="12" rx="2"/><line class="bm" x1="530" y1="290" x2="530" y2="306"/>
+<text class="lb" x="519" y="262" text-anchor="middle">sensores</text>
+<rect class="pn" x="640" y="96" width="104" height="190" rx="6"/><line class="pnl" x1="692" y1="100" x2="692" y2="282"/>
+<circle class="l1" cx="656" cy="114" r="4"/><circle class="l2" cx="670" cy="114" r="4"/><circle class="l3" cx="684" cy="114" r="4"/>
+<rect class="hdl" x="684" y="180" width="4" height="22" rx="2"/><rect class="hdl" x="696" y="180" width="4" height="22" rx="2"/>
+<path class="pnl" d="M704 250 H732 M704 258 H732 M704 266 H732"/>
+<text class="lb b" x="692" y="302" text-anchor="middle">painel elétrico</text>
+</svg><div class="vin-c"><span class="vplay-i"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M17 11 L38 24 L17 37 Z" fill="currentColor"/></svg></span><b>ECX/DCX em operação</b><span>vídeo no YouTube, 54 s; o player carrega ao abrir este slide</span></div></div></div>
+    <p class="foto-leg"><a class="yt-a" href="https://www.youtube.com/watch?v=6e-hDKcO1i8&amp;t=199s" target="_blank" rel="noopener">Abrir no YouTube &#8599;</a> Vídeo: Ambev, Treinamentos Técnicos Supply &ndash; NT 4, módulo 1 (YouTube, Paola Diaz Bilbao, 2020), 03:19&ndash;04:13. Outra unidade da Ambev; ilustrativo.</p>
+  </div>
+  <div class="s3-r">
+    <div class="fx">
+      <div class="fx-h"><span class="fx-tag">DCX</span>no início da linha</div>
+      <ol class="fx-s"><li>entrada das garrafeiras com garrafas vazias</li><li>retirada das garrafas por sucção (tulipas do cabeçote)</li><li>garrafas e garrafeiras seguem separadas</li></ol>
+      <div class="ts">Ambev (2020), treinamento técnico, módulo 1; Medeiros&nbsp;(2025,&nbsp;p.&nbsp;47)</div>
+    </div>
+    <div class="fx ecx">
+      <div class="fx-h"><span class="fx-tag">ECX</span>no fim da linha, antes da paletizadora</div>
+      <ol class="fx-s"><li>garrafas cheias guiadas até as tulipas do cabeçote</li><li>garrafeiras vazias centralizadas embaixo</li><li>encaixotamento e saída das garrafeiras cheias</li></ol>
+      <div class="ts">Ambev (2020), treinamento técnico, módulo 1; Medeiros&nbsp;(2025,&nbsp;p.&nbsp;47)</div>
+    </div>
+    <div class="fx-x">Tecnologia de translação &ldquo;vai e vem&rdquo; (Sanmartin)</div>
+  </div>
+</div></div>
+  <footer class="ft"><div class="src">Fonte: Ambev (2020), Treinamentos Técnicos Supply &ndash; NT 4, módulo 1 (vídeo, 03:19&ndash;04:13); Medeiros (2025, p. 47, Fig. 8). Máquina de outra unidade da Ambev: ilustra o funcionamento, não é evidência sobre a planta de Uberlândia.</div><div class="pg">3</div><span class="logo"></span></footer>
+  
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:10</b> (acumulado 2:30 de 15:00)</p><p>Esta é a ECX/DCX em operação, num vídeo de treinamento da própria Ambev (outra unidade). As garrafas cheias são guiadas e sugadas pelas tulipas do cabeçote; as garrafeiras vazias chegam por baixo, são centralizadas, e o cabeçote desce e solta as garrafas. A DCX faz o inverso no início da linha. Muitas peças móveis, guias e sensores: por isso o posto concentra 38% das falhas da linha. [Clicar no play; o vídeo tem 54 s e pausa sozinho ao passar de slide.]</p></aside>
+</section>
+<section class="slide s-mapa" id="s04" data-num="4">
   <header class="hd"><div class="eyebrow">T1 &middot; Ramo, processo e tipos de manutenção</div><h2 class="title">Mapa da linha: o posto ECX/DCX tem a pior disponibilidade</h2></header>
   <div class="body">
 <p class="lede">Cervejaria &middot; envase de cerveja em garrafa retornável (600 mL e 1 L) &middot; 24 &times; 7 &middot; Linha 101 da mesma unidade (Medeiros, 2025)</p>
@@ -553,7 +646,7 @@ body.shot .hs .hs-n{animation:none}
   <line class="ar" x1="140" y1="68.0" x2="168" y2="68.0" marker-end="url(#ah)"/><line class="ar" x1="290" y1="68.0" x2="318" y2="68.0" marker-end="url(#ah)"/><line class="ar" x1="440" y1="68.0" x2="468" y2="68.0" marker-end="url(#ah)"/><line class="ar" x1="590" y1="68.0" x2="618" y2="68.0" marker-end="url(#ah)"/><line class="ar" x1="680" y1="106" x2="680" y2="252" marker-end="url(#ah)"/><line class="ar" x1="620" y1="284.0" x2="522" y2="244.0" marker-end="url(#ah)"/><line class="ar" x1="620" y1="300.0" x2="522" y2="340.0" marker-end="url(#ah)"/><line class="ar" x1="400" y1="244.0" x2="292" y2="284.0" marker-end="url(#ah)"/><line class="ar" x1="400" y1="340.0" x2="292" y2="300.0" marker-end="url(#ah)"/><line class="ar" x1="170" y1="292.0" x2="142" y2="292.0" marker-end="url(#ah)"/>
   <text class="fl" x="20" y="18">garrafas &rarr;</text>
 
-  <g class="mq st-aten" data-m="DPL1" tabindex="0" role="button" aria-label="DPL1 Despaletizadora"><rect class="nb" x="20" y="30" width="120" height="76" rx="10"/><rect class="sb" x="20" y="30" width="7" height="76" rx="3"/><text class="code" x="34" y="54">DPL1</text><text class="nm" x="34" y="70">Despaletizadora</text><text class="dm" x="34" y="96">61,3%</text></g><g class="mq st-crit lk" data-m="DCX" tabindex="0" role="button" aria-label="DCX Desencaixotadora"><rect class="nb" x="170" y="30" width="120" height="76" rx="10"/><rect class="sb" x="170" y="30" width="7" height="76" rx="3"/><text class="code" x="184" y="54">DCX</text><text class="nm" x="184" y="70">Desencaixotadora</text><text class="dm" x="184" y="96">52,3%</text><g class="badge"><rect x="244" y="20" width="52" height="20" rx="10"/><text x="270" y="34" text-anchor="middle">slide 4</text></g></g><g class="mq st-aten" data-m="LGF" tabindex="0" role="button" aria-label="LGF Lavadora de garrafas"><rect class="nb" x="320" y="30" width="120" height="76" rx="10"/><rect class="sb" x="320" y="30" width="7" height="76" rx="3"/><text class="code" x="334" y="54">LGF</text><text class="nm" x="334" y="70">Lavadora de garrafas</text><text class="dm" x="334" y="96">81,8%</text></g><g class="mq st-ok" data-m="UIP" tabindex="0" role="button" aria-label="UIP Inspetor eletrônico"><rect class="nb" x="470" y="30" width="120" height="76" rx="10"/><rect class="sb" x="470" y="30" width="7" height="76" rx="3"/><text class="code" x="484" y="54">UIP</text><text class="nm" x="484" y="70">Inspetor eletrônico</text><text class="dm" x="484" y="96">92,0%</text></g><g class="mq st-aten" data-m="ECH" tabindex="0" role="button" aria-label="ECH Enchedora"><rect class="nb" x="620" y="30" width="120" height="76" rx="10"/><rect class="sb" x="620" y="30" width="7" height="76" rx="3"/><text class="code" x="634" y="54">ECH</text><text class="nm" x="634" y="70">Enchedora</text><text class="dm" x="634" y="96">76,7%</text></g><g class="mq st-ok" data-m="PZ" tabindex="0" role="button" aria-label="PZ Pasteurizador"><rect class="nb" x="620" y="254" width="120" height="76" rx="10"/><rect class="sb" x="620" y="254" width="7" height="76" rx="3"/><text class="code" x="634" y="278">PZ</text><text class="nm" x="634" y="294">Pasteurizador</text><text class="dm" x="634" y="320">99,7%</text></g><g class="mq st-aten" data-m="ROT1" tabindex="0" role="button" aria-label="ROT1 Rotuladora 1"><rect class="nb" x="400" y="206" width="120" height="76" rx="10"/><rect class="sb" x="400" y="206" width="7" height="76" rx="3"/><text class="code" x="414" y="230">ROT1</text><text class="nm" x="414" y="246">Rotuladora 1</text><text class="dm" x="414" y="272">72,3%</text></g><g class="mq st-aten" data-m="ROT2" tabindex="0" role="button" aria-label="ROT2 Rotuladora 2"><rect class="nb" x="400" y="302" width="120" height="76" rx="10"/><rect class="sb" x="400" y="302" width="7" height="76" rx="3"/><text class="code" x="414" y="326">ROT2</text><text class="nm" x="414" y="342">Rotuladora 2</text><text class="dm" x="414" y="368">75,2%</text></g><g class="mq st-crit lk" data-m="ECX" tabindex="0" role="button" aria-label="ECX Encaixotadora"><rect class="nb" x="170" y="254" width="120" height="76" rx="10"/><rect class="sb" x="170" y="254" width="7" height="76" rx="3"/><text class="code" x="184" y="278">ECX</text><text class="nm" x="184" y="294">Encaixotadora</text><text class="dm" x="184" y="320">46,6%</text><g class="badge"><rect x="244" y="244" width="52" height="20" rx="10"/><text x="270" y="258" text-anchor="middle">slide 4</text></g></g><g class="mq st-crit" data-m="PL1" tabindex="0" role="button" aria-label="PL1 Paletizadora"><rect class="nb" x="20" y="254" width="120" height="76" rx="10"/><rect class="sb" x="20" y="254" width="7" height="76" rx="3"/><text class="code" x="34" y="278">PL1</text><text class="nm" x="34" y="294">Paletizadora</text><text class="dm" x="34" y="320">52,1%</text></g>
+  <g class="mq st-aten" data-m="DPL1" tabindex="0" role="button" aria-label="DPL1 Despaletizadora"><rect class="nb" x="20" y="30" width="120" height="76" rx="10"/><rect class="sb" x="20" y="30" width="7" height="76" rx="3"/><text class="code" x="34" y="54">DPL1</text><text class="nm" x="34" y="70">Despaletizadora</text><text class="dm" x="34" y="96">61,3%</text></g><g class="mq st-crit lk" data-m="DCX" tabindex="0" role="button" aria-label="DCX Desencaixotadora"><rect class="nb" x="170" y="30" width="120" height="76" rx="10"/><rect class="sb" x="170" y="30" width="7" height="76" rx="3"/><text class="code" x="184" y="54">DCX</text><text class="nm" x="184" y="70">Desencaixotadora</text><text class="dm" x="184" y="96">52,3%</text><g class="badge"><rect x="244" y="20" width="52" height="20" rx="10"/><text x="270" y="34" text-anchor="middle">slide 5</text></g></g><g class="mq st-aten" data-m="LGF" tabindex="0" role="button" aria-label="LGF Lavadora de garrafas"><rect class="nb" x="320" y="30" width="120" height="76" rx="10"/><rect class="sb" x="320" y="30" width="7" height="76" rx="3"/><text class="code" x="334" y="54">LGF</text><text class="nm" x="334" y="70">Lavadora de garrafas</text><text class="dm" x="334" y="96">81,8%</text></g><g class="mq st-ok" data-m="UIP" tabindex="0" role="button" aria-label="UIP Inspetor eletrônico"><rect class="nb" x="470" y="30" width="120" height="76" rx="10"/><rect class="sb" x="470" y="30" width="7" height="76" rx="3"/><text class="code" x="484" y="54">UIP</text><text class="nm" x="484" y="70">Inspetor eletrônico</text><text class="dm" x="484" y="96">92,0%</text></g><g class="mq st-aten" data-m="ECH" tabindex="0" role="button" aria-label="ECH Enchedora"><rect class="nb" x="620" y="30" width="120" height="76" rx="10"/><rect class="sb" x="620" y="30" width="7" height="76" rx="3"/><text class="code" x="634" y="54">ECH</text><text class="nm" x="634" y="70">Enchedora</text><text class="dm" x="634" y="96">76,7%</text></g><g class="mq st-ok" data-m="PZ" tabindex="0" role="button" aria-label="PZ Pasteurizador"><rect class="nb" x="620" y="254" width="120" height="76" rx="10"/><rect class="sb" x="620" y="254" width="7" height="76" rx="3"/><text class="code" x="634" y="278">PZ</text><text class="nm" x="634" y="294">Pasteurizador</text><text class="dm" x="634" y="320">99,7%</text></g><g class="mq st-aten" data-m="ROT1" tabindex="0" role="button" aria-label="ROT1 Rotuladora 1"><rect class="nb" x="400" y="206" width="120" height="76" rx="10"/><rect class="sb" x="400" y="206" width="7" height="76" rx="3"/><text class="code" x="414" y="230">ROT1</text><text class="nm" x="414" y="246">Rotuladora 1</text><text class="dm" x="414" y="272">72,3%</text></g><g class="mq st-aten" data-m="ROT2" tabindex="0" role="button" aria-label="ROT2 Rotuladora 2"><rect class="nb" x="400" y="302" width="120" height="76" rx="10"/><rect class="sb" x="400" y="302" width="7" height="76" rx="3"/><text class="code" x="414" y="326">ROT2</text><text class="nm" x="414" y="342">Rotuladora 2</text><text class="dm" x="414" y="368">75,2%</text></g><g class="mq st-crit lk" data-m="ECX" tabindex="0" role="button" aria-label="ECX Encaixotadora"><rect class="nb" x="170" y="254" width="120" height="76" rx="10"/><rect class="sb" x="170" y="254" width="7" height="76" rx="3"/><text class="code" x="184" y="278">ECX</text><text class="nm" x="184" y="294">Encaixotadora</text><text class="dm" x="184" y="320">46,6%</text><g class="badge"><rect x="244" y="244" width="52" height="20" rx="10"/><text x="270" y="258" text-anchor="middle">slide 5</text></g></g><g class="mq st-crit" data-m="PL1" tabindex="0" role="button" aria-label="PL1 Paletizadora"><rect class="nb" x="20" y="254" width="120" height="76" rx="10"/><rect class="sb" x="20" y="254" width="7" height="76" rx="3"/><text class="code" x="34" y="278">PL1</text><text class="nm" x="34" y="294">Paletizadora</text><text class="dm" x="34" y="320">52,1%</text></g>
 </svg>
     <div class="legenda">
       <span class="lg"><i class="sw st-crit"></i>&lt; 60%</span>
@@ -568,7 +661,7 @@ body.shot .hs .hs-n{animation:none}
 <table class="mtab"><tr><th></th><th>DM set/24</th><th>DM out/24</th><th>falhas set</th><th>falhas out</th></tr>
 <tr><td><b>ECX</b></td><td>48,09%</td><td>45,07%</td><td>5.759</td><td>5.044</td></tr>
 <tr><td><b>DCX</b></td><td>55,06%</td><td>49,55%</td><td>4.527</td><td>4.492</td></tr></table>
-<div class="mp-hint">Passe o mouse ou clique numa máquina. <b>ECX ou DCX &rarr; slide 4.</b></div></div>
+<div class="mp-hint">Passe o mouse ou clique numa máquina. <b>ECX ou DCX &rarr; slide 5.</b></div></div>
     
 <div class="tipos">
   <div class="tp-h">Tipos de manutenção na planta</div>
@@ -580,11 +673,11 @@ body.shot .hs .hs-n{animation:none}
 </div>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 45&ndash;53, 49, 61&ndash;64, 68); Gois e Ribeiro (2022, p. 22&ndash;23). Cor: DM média set&ndash;out/24 (Tab. 7.2 do grupo).</div><div class="pg">3</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 45&ndash;53, 49, 61&ndash;64, 68); Gois e Ribeiro (2022, p. 22&ndash;23). Cor: DM média set&ndash;out/24 (Tab. 7.2 do grupo).</div><div class="pg">4</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:30</b> (acumulado 2:50 de 15:00)</p><p>Este é o mapa da Linha 101, colorido pela disponibilidade média de setembro e outubro de 2024. O posto ECX/DCX é o ponto mais crítico: a ECX ficou entre 45% e 48% de disponibilidade. À direita, os tipos de manutenção que a planta já pratica; a detectiva não aparece nas fontes e é a lacuna que propomos cobrir. [Passar o mouse numa máquina para mostrar os dados; clicar na ECX para ir ao próximo slide.]</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:20</b> (acumulado 3:50 de 15:00)</p><p>Este é o mapa da Linha 101, colorido pela disponibilidade média de setembro e outubro de 2024. O posto ECX/DCX é o ponto mais crítico: a ECX ficou entre 45% e 48% de disponibilidade. À direita, os tipos de manutenção que a planta já pratica; a detectiva não aparece nas fontes e é a lacuna que propomos cobrir. [Passar o mouse numa máquina para mostrar os dados; clicar na ECX para ir ao próximo slide.]</p></aside>
 </section>
-<section class="slide s-foto" id="s04" data-num="4">
+<section class="slide s-foto" id="s05" data-num="5">
   <header class="hd"><div class="eyebrow">T1/T2 &middot; Tipos de manutenção no equipamento-foco</div><h2 class="title">Onde cada tipo de manutenção acontece na ECX/DCX</h2></header>
   <div class="body">
 <div class="s4">
@@ -629,10 +722,10 @@ body.shot .hs .hs-n{animation:none}
   </div>
   <div class="s4-r">
     <button class="tl" data-hs="autonoma"><span class="hs-n">1</span><span class="tl-t"><b>Autônoma</b><br><span>Operador &middot; turno / dia / semana</span></span><span class="tl-p">&#9654;</span></button><button class="tl" data-hs="preventiva"><span class="hs-n">2</span><span class="tl-t"><b>Preventiva</b><br><span>Manutenção &middot; semanal (parada) a anual</span></span><span class="tl-p">&#9654;</span></button><button class="tl" data-hs="detectiva"><span class="hs-n">3</span><span class="tl-t"><b>Detectiva</b><br><span>Operador &middot; a cada turno / diária</span></span><span class="tl-p">&#9654;</span></button><button class="tl" data-hs="corretiva"><span class="hs-n">4</span><span class="tl-t"><b>Corretiva</b><br><span>Operador + manutenção &middot; quando falha</span></span><span class="tl-p">&#9654;</span></button><button class="tl" data-hs="preditiva"><span class="hs-n">5</span><span class="tl-t"><b>Preditiva</b><br><span>Terceiro &middot; trimestral</span></span><span class="tl-p">&#9654;</span></button>
-    <button class="btn-mapa" data-go="s03">&larr; voltar ao mapa</button>
+    <button class="btn-mapa" data-go="s04">&larr; voltar ao mapa</button>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: plano padronizado do grupo (frequência e responsável); Medeiros (2025, p. 49, 51&ndash;52); esquema elaborado pelo grupo; vídeos de terceiros exibidos pelo YouTube: Paola Diaz Bilbao (2020), Mundo da Elétrica (2015).</div><div class="pg">4</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: plano padronizado do grupo (frequência e responsável); Medeiros (2025, p. 49, 51&ndash;52); esquema elaborado pelo grupo; vídeos de terceiros exibidos pelo YouTube: Paola Diaz Bilbao (2020), Mundo da Elétrica (2015).</div><div class="pg">5</div><span class="logo"></span></footer>
   <div class="modal" id="modal" aria-hidden="true">
   <div class="modal-box">
 <div class="mc" data-k="autonoma" data-v="V09">
@@ -681,9 +774,9 @@ body.shot .hs .hs-n{animation:none}
   </div>
 </div><button class="mclose" aria-label="Fechar">&times;</button>
   <div class="mesc">Esc fecha</div></div></div>
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:30</b> (acumulado 4:20 de 15:00)</p><p>Aqui está a ECX/DCX com os cinco tipos de manutenção no lugar em que acontecem. [Abrir um ou dois vídeos, cerca de 20 s cada: autônoma e detectiva.] Os vídeos são do treinamento técnico da Ambev sobre esse equipamento, gravados em outra unidade; a termografia é de outro fabricante e é só ilustrativa. Frequência e responsável vêm do nosso plano padronizado.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:20</b> (acumulado 5:10 de 15:00)</p><p>Aqui está a ECX/DCX com os cinco tipos de manutenção no lugar em que acontecem. [Abrir um ou dois vídeos, cerca de 20 s cada: autônoma e detectiva.] Os vídeos são do treinamento técnico da Ambev sobre esse equipamento, gravados em outra unidade; a termografia é de outro fabricante e é só ilustrativa. Frequência e responsável vêm do nosso plano padronizado.</p></aside>
 </section>
-<section class="slide " id="s05" data-num="5">
+<section class="slide " id="s06" data-num="6">
   <header class="hd"><div class="eyebrow">T1 &middot; Satisfação e pontos de melhoria</div><h2 class="title">Diagnóstico: os indicadores apontam satisfação baixa com a manutenção</h2></header>
   <div class="body">
 <div class="s5">
@@ -703,14 +796,14 @@ body.shot .hs .hs-n{animation:none}
       <div class="ts">Premissa P18: nenhuma fonte mede satisfação; questionário proposto no relatório.</div></div>
     <div class="h4">Matriz GUT: 3 primeiros pontos de melhoria</div>
     <table class="gut"><tr><td class="gn">100</td><td>Disponibilidade da ECX/DCX de 45–55% (pior posto da linha)<div class="gs">Medeiros (2025), p. 51–53</div></td></tr><tr><td class="gn">64</td><td>Aderência ao plano de manutenção de 67,69% (95 ordens pendentes)<div class="gs">Gois e Ribeiro (2022), p. 26</div></td></tr><tr><td class="gn">48</td><td>Parada semanal sem programação definida; CIL esquecido<div class="gs">Medeiros (2025), p. 55</div></td></tr></table>
-    <button class="dd" data-go="d05">&#9656; GUT completo (7 problemas)</button>
+    <button class="dd" data-go="d06">&#9656; GUT completo (7 problemas)</button>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 23, 26, 27); Medeiros (2025, p. 51&ndash;53); ABRAMAN (2017 apud Sandim, 2021). Premissa P18. G &times; U &times; T: avaliação do grupo.</div><div class="pg">5</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 23, 26, 27); Medeiros (2025, p. 51&ndash;53); ABRAMAN (2017 apud Sandim, 2021). Premissa P18. G &times; U &times; T: avaliação do grupo.</div><div class="pg">6</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 5:20 de 15:00)</p><p>Nenhuma fonte mede a satisfação, então a inferimos por indicadores: orçamento 35,7% acima do planejado em janeiro de 2022, só 67,69% do plano executado, corretivas subindo de 612 para 996 por ano e a ECX disponível menos da metade do tempo. Daí a nota 2 de 5, declarada como premissa P18. A matriz GUT põe a disponibilidade da ECX/DCX em primeiro lugar.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 6:00 de 15:00)</p><p>Nenhuma fonte mede a satisfação, então a inferimos por indicadores: orçamento 35,7% acima do planejado em janeiro de 2022, só 67,69% do plano executado, corretivas subindo de 612 para 996 por ano e a ECX disponível menos da metade do tempo. Daí a nota 2 de 5, declarada como premissa P18. A matriz GUT põe a disponibilidade da ECX/DCX em primeiro lugar.</p></aside>
 </section>
-<section class="slide " id="s06" data-num="6">
+<section class="slide " id="s07" data-num="7">
   <header class="hd"><div class="eyebrow">T1 &middot; Escolha do equipamento-foco</div><h2 class="title">Por que a ECX/DCX: grau I de criticidade e 38% das falhas da linha</h2></header>
   <div class="body">
 <div class="s6">
@@ -725,7 +818,7 @@ body.shot .hs .hs-n{animation:none}
       <table class="tt"><tr><th>máquina</th><th class="r">pontos</th><th class="r">grau</th></tr><tr class="hl"><td><b>ECX</b></td><td class="r">100</td><td class="r">I</td></tr><tr class=""><td><b>PL1</b></td><td class="r">90</td><td class="r">I</td></tr><tr class="hl"><td><b>DCX</b></td><td class="r">90</td><td class="r">I</td></tr><tr class=""><td><b>ECH</b></td><td class="r">90</td><td class="r">I</td></tr></table>
       <div class="ts">ECX: maior pontuação; DCX: mesmo posto operário (Medeiros, 2025, p. 51).</div>
     </div>
-    <button class="dd" data-go="d06">&#9656; Tab. 7.2 completa (10 máquinas)</button>
+    <button class="dd" data-go="d07">&#9656; Tab. 7.2 completa (10 máquinas)</button>
   </div>
   <div class="s6-r">
     <div class="h4">Falhas por máquina, set/24 (micro + macro), Linha 101</div>
@@ -733,11 +826,11 @@ body.shot .hs .hs-n{animation:none}
     <div class="callout"><b>ECX + DCX = 38%</b> das 26.968 falhas do mês. Comparador: em outra cervejaria, a encaixotadora também foi a 1&ordf; causa de ineficiência da linha (Freitas, 2018).</div>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 51); critérios das Tab. 7.1 e 7.2 [A08 p7&ndash;8], pontuação do grupo; hora parada pelas premissas P01&ndash;P02; Freitas (2018, p. 22).</div><div class="pg">6</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 51); critérios das Tab. 7.1 e 7.2 [A08 p7&ndash;8], pontuação do grupo; hora parada pelas premissas P01&ndash;P02; Freitas (2018, p. 22).</div><div class="pg">7</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 6:20 de 15:00)</p><p>A escolha seguiu as tabelas de criticidade da aula 8. A linha é classe A, com 92 pontos, e a ECX fica no grau I com 100 pontos; a DCX também é grau I e é o mesmo posto operário. No Pareto de setembro de 2024, as duas somam 38% das falhas da linha.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 7:00 de 15:00)</p><p>A escolha seguiu as tabelas de criticidade da aula 8. A linha é classe A, com 92 pontos, e a ECX fica no grau I com 100 pontos; a DCX também é grau I e é o mesmo posto operário. No Pareto de setembro de 2024, as duas somam 38% das falhas da linha.</p></aside>
 </section>
-<section class="slide " id="s07" data-num="7">
+<section class="slide " id="s08" data-num="8">
   <header class="hd"><div class="eyebrow">T2 &middot; Gestão, preventiva e qualidade</div><h2 class="title">Gestão atual: o sistema existe, mas a execução do plano oscila</h2></header>
   <div class="body">
 <div class="flow">
@@ -761,18 +854,18 @@ body.shot .hs .hs-n{animation:none}
     <div class="ts">Medeiros (2025, p. 46); treinamento técnico Ambev (V10, V11)</div></div>
 </div>
 <div class="lacunas"><b>Lacunas:</b> sem programação definida para a parada e CIL esquecido; tarefas sem dono no Smartcheck (Medeiros, 2025, p. 55); canibalização de peças fez o backlog crescer (Gois; Ribeiro, 2022, p. 22&ndash;23).</div></div>
-  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 46&ndash;48, 55, 58&ndash;59, 63); Gois e Ribeiro (2022, p. 22&ndash;28, 32).</div><div class="pg">7</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 46&ndash;48, 55, 58&ndash;59, 63); Gois e Ribeiro (2022, p. 22&ndash;28, 32).</div><div class="pg">8</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 7:10 de 15:00)</p><p>A gestão já tem sistema: notas e ordens no SAP, CIL no Smartcheck, perdas no LMS e uma parada semanal na terça à noite. O problema é a execução: em 2022 a execução do plano foi de 67,69% em janeiro a 98,4% em julho, e em 2024 faltava programação para a parada e o CIL era esquecido.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 7:50 de 15:00)</p><p>A gestão já tem sistema: notas e ordens no SAP, CIL no Smartcheck, perdas no LMS e uma parada semanal na terça à noite. O problema é a execução: em 2022 a execução do plano foi de 67,69% em janeiro a 98,4% em julho, e em 2024 faltava programação para a parada e o CIL era esquecido.</p></aside>
 </section>
-<section class="slide " id="s08" data-num="8">
+<section class="slide " id="s09" data-num="9">
   <header class="hd"><div class="eyebrow">T2 &middot; Plano padronizado e reaproveitável</div><h2 class="title">Plano padronizado: 15 tarefas, cada uma com dono, frequência e critério</h2></header>
   <div class="body">
 <div class="s8">
   <div class="s8-l">
     <div class="h4">15 tarefas por tipo e responsável</div>
     <div class="tcard t-aut"><div class="tc-n">4</div><div><b>Autônoma</b> &middot; Operador<br><span>Retirar cacos e restos de rótulo das guias (a cada turno)</span></div></div><div class="tcard t-det"><div class="tc-n">2</div><div><b>Detectiva</b> &middot; Operador<br><span>Testar sensores de garrafa caída e caixa incompleta com peça-teste (a cada turno)</span></div></div><div class="tcard t-prv"><div class="tc-n">7</div><div><b>Preventiva</b> &middot; Manutenção<br><span>Inspecionar e trocar placas-guia e tulipas fora do critério (semanal, na parada)</span></div></div><div class="tcard t-prd"><div class="tc-n">2</div><div><b>Preditiva</b> &middot; Terceiro<br><span>Termografia do painel e dos motores; vibração e óleo dos redutores (trimestral)</span></div></div>
-    <button class="dd" data-go="d08">&#9656; Plano completo (15 tarefas)</button>
+    <button class="dd" data-go="d09">&#9656; Plano completo (15 tarefas)</button>
   </div>
   <div class="s8-r">
     <div class="h4">Carga do plano, HH/mês (ECX + DCX)</div>
@@ -791,11 +884,11 @@ body.shot .hs .hs-n{animation:none}
   <div><b>Restaurar antes de delegar:</b> equipamento degradado não é piloto de MA [A13 p3]</div>
   <div><b>Reaproveitável</b> nas ECX/DCX das outras linhas da unidade</div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: plano do grupo (apêndice A); premissa P08; ABRAMAN (2013 apud Xavier, 2015); Macarrão Junior (2026, aulas 12 e 13).</div><div class="pg">8</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: plano do grupo (apêndice A); premissa P08; ABRAMAN (2013 apud Xavier, 2015); Macarrão Junior (2026, aulas 12 e 13).</div><div class="pg">9</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 8:10 de 15:00)</p><p>Propomos um plano padronizado com 15 tarefas, cada uma com responsável, frequência e critério de aceitação. O operador fica com limpeza, inspeção e testes simples, só em pontos sem contato com o produto; a manutenção fica com as preventivas na parada; a preditiva continua terceirizada. Antes de delegar ao operador, restauramos a máquina, porque equipamento degradado não deve ser piloto de manutenção autônoma.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 8:50 de 15:00)</p><p>Propomos um plano padronizado com 15 tarefas, cada uma com responsável, frequência e critério de aceitação. O operador fica com limpeza, inspeção e testes simples, só em pontos sem contato com o produto; a manutenção fica com as preventivas na parada; a preditiva continua terceirizada. Antes de delegar ao operador, restauramos a máquina, porque equipamento degradado não deve ser piloto de manutenção autônoma.</p></aside>
 </section>
-<section class="slide " id="s09" data-num="9">
+<section class="slide " id="s10" data-num="10">
   <header class="hd"><div class="eyebrow">T3 &middot; TPM e Lean</div><h2 class="title">Cada ação do programa entra num pilar do TPM e num princípio Lean</h2></header>
   <div class="body">
 <div class="h4">8 pilares do TPM [A06 p7&ndash;15]</div>
@@ -803,11 +896,11 @@ body.shot .hs .hs-n{animation:none}
 <div class="h4 mt">5 princípios do Lean [A06 p23&ndash;25]</div>
 <div class="lns"><div class="ln"><b>Valor</b><span>garrafa encaixotada e entregue: a disponibilidade da ECX é o valor</span></div><div class="ln"><b>Fluxo de valor</b><span>ECX/DCX = 38% das falhas: o gargalo do fluxo (P09)</span></div><div class="ln"><b>Fluxo contínuo</b><span>menos micro paradas; ECX 12&ndash;14% do tempo em acúmulo</span></div><div class="ln"><b>Produção puxada</b><span>peças e kits puxados pela programação da parada</span></div><div class="ln"><b>Perfeição</b><span>PDCA mensal sobre os 11 indicadores</span></div></div>
 <div class="desp"><b>Desperdícios atacados:</b> espera (ECX 36&ndash;38% do tempo em falha) &middot; defeitos (caixa incompleta, garrafa quebrada) &middot; movimentação (procurar ferramenta &rarr; kits por posto, Medeiros, 2025, p. 61&ndash;64)</div></div>
-  <footer class="ft"><div class="src">Fonte: Macarrão Junior (2026, aula 06, slides 7&ndash;15, 23&ndash;25); Medeiros (2025, p. 52&ndash;53, 61&ndash;64); premissas P09, P11&ndash;P13.</div><div class="pg">9</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Macarrão Junior (2026, aula 06, slides 7&ndash;15, 23&ndash;25); Medeiros (2025, p. 52&ndash;53, 61&ndash;64); premissas P09, P11&ndash;P13.</div><div class="pg">10</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 9:00 de 15:00)</p><p>Cada ação do programa está ligada a um dos oito pilares do TPM e a um princípio Lean. O núcleo é a manutenção planejada junto com a autônoma, sustentadas por treinamento; o ganho Lean é reduzir a espera e os defeitos no gargalo do fluxo.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:40</b> (acumulado 9:30 de 15:00)</p><p>Cada ação do programa está ligada a um dos oito pilares do TPM e a um princípio Lean. O núcleo é a manutenção planejada junto com a autônoma, sustentadas por treinamento; o ganho Lean é reduzir a espera e os defeitos no gargalo do fluxo.</p></aside>
 </section>
-<section class="slide " id="s10" data-num="10">
+<section class="slide " id="s11" data-num="11">
   <header class="hd"><div class="eyebrow">T3 &middot; Pessoal e terceirização</div><h2 class="title">Pessoal: núcleo próprio, mais 1 técnico de PCM, e terceirização seletiva</h2></header>
   <div class="body">
 <div class="g3 s10">
@@ -834,11 +927,11 @@ body.shot .hs .hs-n{animation:none}
     <p>Contrato <b>por resultado</b>, não por homem-hora [A09 p4].</p>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 66, Tab. 4); Portal Salário/Novo CAGED (2026); CAIXA, SINAPI-MG (2026); TRF2 (2026), fator K; Silva (2023); ABRAMAN (2017 apud Sandim, 2021). Premissas P05&ndash;P06, P12&ndash;P13, P16&ndash;P17.</div><div class="pg">10</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Medeiros (2025, p. 66, Tab. 4); Portal Salário/Novo CAGED (2026); CAIXA, SINAPI-MG (2026); TRF2 (2026), fator K; Silva (2023); ABRAMAN (2017 apud Sandim, 2021). Premissas P05&ndash;P06, P12&ndash;P13, P16&ndash;P17.</div><div class="pg">11</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 9:50 de 15:00)</p><p>O quadro atual estimado é de 6 técnicos e 1 supervisor; acrescentamos 1 técnico de planejamento e confiabilidade. Com salário do CAGED e encargos do SINAPI-MG, a hora própria sai R$ 34,19 e a terceira R$ 39,79, 16,4% mais cara. Por isso a terceirização é seletiva: preditiva e apoio na parada, com contrato por resultado.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 10:20 de 15:00)</p><p>O quadro atual estimado é de 6 técnicos e 1 supervisor; acrescentamos 1 técnico de planejamento e confiabilidade. Com salário do CAGED e encargos do SINAPI-MG, a hora própria sai R$ 34,19 e a terceira R$ 39,79, 16,4% mais cara. Por isso a terceirização é seletiva: preditiva e apoio na parada, com contrato por resultado.</p></aside>
 </section>
-<section class="slide " id="s11" data-num="11">
+<section class="slide " id="s12" data-num="12">
   <header class="hd"><div class="eyebrow">T3 &middot; Orçamento e retorno</div><h2 class="title">Orçamento: +13,9% no ano 1, pago com +0,16 p.p. de OAE</h2></header>
   <div class="body">
 <div class="s11">
@@ -860,11 +953,11 @@ body.shot .hs .hs-n{animation:none}
     </div>
   </div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 27, 33); Ambev, Form 20-F (receita e custo por hL, 2022); ABRAMAN (2011 apud Gonçalves Junior et al., 2015; 2017 apud Sandim, 2021; apud Kardec e Nascif, 2009); Wireman (2004 apud Macarrão Junior, 2026, aula 08); Medeiros (2025, p. 54, 69). Premissas P01&ndash;P04, P07, P09, P11&ndash;P15.</div><div class="pg">11</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: Gois e Ribeiro (2022, p. 27, 33); Ambev, Form 20-F (receita e custo por hL, 2022); ABRAMAN (2011 apud Gonçalves Junior et al., 2015; 2017 apud Sandim, 2021; apud Kardec e Nascif, 2009); Wireman (2004 apud Macarrão Junior, 2026, aula 08); Medeiros (2025, p. 54, 69). Premissas P01&ndash;P04, P07, P09, P11&ndash;P15.</div><div class="pg">12</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:20</b> (acumulado 11:10 de 15:00)</p><p>O orçamento sobe 13,9% no ano 1, por causa da restauração única, e fica 1,1% acima do atual no ano 2. Mesmo assim, o custo de manutenção fica em 0,36% do faturamento estimado, bem abaixo das referências da ABRAMAN, o que indica que o orçamento da fonte não inclui mão de obra (premissa P04). Uma hora parada vale cerca de R$ 18,7 mil a 25% da margem; o ano 1 se paga com 0,16 ponto de OAE, contra uma meta de 3 pontos.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 1:10</b> (acumulado 11:30 de 15:00)</p><p>O orçamento sobe 13,9% no ano 1, por causa da restauração única, e fica 1,1% acima do atual no ano 2. Mesmo assim, o custo de manutenção fica em 0,36% do faturamento estimado, bem abaixo das referências da ABRAMAN, o que indica que o orçamento da fonte não inclui mão de obra (premissa P04). Uma hora parada vale cerca de R$ 18,7 mil a 25% da margem; o ano 1 se paga com 0,16 ponto de OAE, contra uma meta de 3 pontos.</p></aside>
 </section>
-<section class="slide " id="s12" data-num="12">
+<section class="slide " id="s13" data-num="13">
   <header class="hd"><div class="eyebrow">T4 &middot; Sistema de controle</div><h2 class="title">Controle: 11 indicadores com base, meta e comparador</h2></header>
   <div class="body">
 <div class="flow fl6">
@@ -876,11 +969,11 @@ body.shot .hs .hs-n{animation:none}
   <div class="fs"><b>Registro</b><span>baixa, causa, indicadores</span></div>
 </div>
 <table class="ind"><tr><th>Indicador</th><th>Linha de base</th><th>Meta 12 meses</th><th>Comparador</th><th>Freq.</th></tr><tr><td><b>Disponibilidade da ECX (DM)</b> <span class="un">%</span></td><td>45,1–48,1 (set–out/24)</td><td class="meta">≥ 60</td><td class="cmpc">DCX −42% de falhas em 6 meses na mesma planta; ABRAMAN 2017: 81% no setor</td><td>Mensal</td></tr><tr><td><b>Falhas ECX + DCX</b> <span class="un">falhas/mês</span></td><td>9.536–10.286</td><td class="meta">≤ 6.000 (−40%)</td><td class="cmpc">DCX: 4.627 → 2.660 (Medeiros, 2025)</td><td>Diário/mensal</td></tr><tr><td><b>OAE da linha</b> <span class="un">%</span></td><td>45,86</td><td class="meta">≥ 48,9 (+3 p.p.)</td><td class="cmpc">Santos (2008): 43,32%; classe mundial: 85%</td><td>Diário</td></tr><tr><td><b>MTBF da linha</b> <span class="un">h</span></td><td>1,63</td><td class="meta">≥ 2,0</td><td class="cmpc">Cintra (2023): 4,88 → 9,98 h</td><td>Mensal</td></tr><tr><td><b>MTTR da linha</b> <span class="un">min</span></td><td>26,36</td><td class="meta">≤ 20</td><td class="cmpc">Cintra (2023): 26,82 → 15,72 min</td><td>Mensal</td></tr><tr><td><b>Execução do plano (MPA)</b> <span class="un">%</span></td><td>67,69 (jan/22) → 98,4 (jul/22)</td><td class="meta">≥ 95 (meta do grupo)</td><td class="cmpc">Gois e Ribeiro (2022): 98,4% em jul/22; indicador listado na A03 p16</td><td>Semanal</td></tr><tr><td><b>Execução do CIL</b> <span class="un">%</span></td><td>98,65</td><td class="meta">≥ 90 (manter)</td><td class="cmpc">Meta da planta (Medeiros, 2025)</td><td>Semanal</td></tr><tr><td><b>Backlog de manutenção</b> <span class="un">semanas</span></td><td>sem valor publicado</td><td class="meta">≤ 2 (meta do grupo)</td><td class="cmpc">fórmula de Kardec e Nascif (2009)</td><td>Semanal</td></tr><tr><td><b>Real / planejado do orçamento</b> <span class="un">%</span></td><td>135,7 (jan/22); 96,8 (fev–jul/22)</td><td class="meta">95–105 (faixa do grupo)</td><td class="cmpc">A08 p19: evitar desvio nos dois sentidos</td><td>Mensal</td></tr><tr><td><b>Custo de manutenção / faturamento</b> <span class="un">%</span></td><td>0,36 (estimado)</td><td class="meta">monitorar</td><td class="cmpc">ABRAMAN: 1,40% (A&amp;B 2011), 4% (2017), 4,13% (Brasil)</td><td>Anual</td></tr><tr><td><b>Horas de treinamento por operador</b> <span class="un">h/ano</span></td><td>não medido</td><td class="meta">≥ 26</td><td class="cmpc">Ambev 2022: 26 h; ABTD: 24 h</td><td>Anual</td></tr></table></div>
-  <footer class="ft"><div class="src">Fonte: estrutura do sistema de controle [A11 p4]; bases: Medeiros (2025, p. 51&ndash;54, 68&ndash;69), Gois e Ribeiro (2022, p. 26&ndash;33); comparadores: ABRAMAN (2017 apud Sandim, 2021), Santos (2008), Cintra (2023), Ambev (2023), ABTD (2021). Metas: P08&ndash;P09.</div><div class="pg">12</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: estrutura do sistema de controle [A11 p4]; bases: Medeiros (2025, p. 51&ndash;54, 68&ndash;69), Gois e Ribeiro (2022, p. 26&ndash;33); comparadores: ABRAMAN (2017 apud Sandim, 2021), Santos (2008), Cintra (2023), Ambev (2023), ABTD (2021). Metas: P08&ndash;P09.</div><div class="pg">13</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 12:00 de 15:00)</p><p>O controle segue o fluxo da aula 11: solicitação, carteira, planejamento, programação, execução e registro. São 11 indicadores, cada um com linha de base, meta de 12 meses e comparador externo; backlog e horas de treinamento não são medidos hoje e passam a ser.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 12:20 de 15:00)</p><p>O controle segue o fluxo da aula 11: solicitação, carteira, planejamento, programação, execução e registro. São 11 indicadores, cada um com linha de base, meta de 12 meses e comparador externo; backlog e horas de treinamento não são medidos hoje e passam a ser.</p></aside>
 </section>
-<section class="slide s-gantt" id="s13" data-num="13">
+<section class="slide s-gantt" id="s14" data-num="14">
   <header class="hd"><div class="eyebrow">T4 &middot; Parada semanal</div><h2 class="title">Parada semanal: a preventiva da ECX só cabe com OS e kits prontos antes</h2></header>
   <div class="body">
 <div class="gantt">
@@ -895,11 +988,11 @@ body.shot .hs .hs-n{animation:none}
   <div class="leg13"><span><i class="old"></i>atividade atual (Medeiros, 2025)</span><span><i class="new"></i>atividade nova (proposta)</span><span><i class="critl"></i>caminho crítico (A11, A12, A13, A14)</span></div>
   <div class="ts">Corte escalonado: DPL 23:00 &rarr; DCX 23:30 &rarr; LGF 00:45 &rarr; ECH 01:45 &rarr; ROT1 03:00 &rarr; ROT2 03:00 &rarr; ECX 03:30 &rarr; PL 04:00. Etapas do planejamento de paradas aplicadas: programação, emissão de OS, caminho crítico, nivelamento, testes finais e avaliação [A11 p6&ndash;7]. Parada de 7 h, 52 vezes por ano (P10).</div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: atividades, tempos e cortes de Medeiros (2025, p. 63, Tab. 3, lidos de figura); atividades A0, A3, A10 e A12: proposta do grupo; Macarrão Junior (2026, aula 11, slides 6&ndash;7). Premissa P10.</div><div class="pg">13</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: atividades, tempos e cortes de Medeiros (2025, p. 63, Tab. 3, lidos de figura); atividades A0, A3, A10 e A12: proposta do grupo; Macarrão Junior (2026, aula 11, slides 6&ndash;7). Premissa P10.</div><div class="pg">14</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 13:00 de 15:00)</p><p>A parada semanal tem 7 horas, das 23h às 6h, na terça. O achado do Gantt é que a ECX só é cortada às 3h30, o que deixa 150 minutos: a preventiva só cabe com ordens e kits prontos antes da parada e com limpeza e manutenção em paralelo, por setores.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 13:10 de 15:00)</p><p>A parada semanal tem 7 horas, das 23h às 6h, na terça. O achado do Gantt é que a ECX só é cortada às 3h30, o que deixa 150 minutos: a preventiva só cabe com ordens e kits prontos antes da parada e com limpeza e manutenção em paralelo, por setores.</p></aside>
 </section>
-<section class="slide " id="s14" data-num="14">
+<section class="slide " id="s15" data-num="15">
   <header class="hd"><div class="eyebrow">T4 &middot; Treinamento dos operadores</div><h2 class="title">Treinamento: 7 módulos e 26 h por operador, no padrão da Ambev</h2></header>
   <div class="body">
 <div class="s14">
@@ -915,11 +1008,11 @@ body.shot .hs .hs-n{animation:none}
 <div class="h4 mt">7 etapas da manutenção autônoma [A13 p4&ndash;9]</div>
 <div class="ets"><div class="et"><span>1</span>Limpeza inicial</div><div class="et"><span>2</span>Causas da sujeira e contramedidas</div><div class="et"><span>3</span>Padrões provisórios de LLR</div><div class="et"><span>4</span>Inspeção geral</div><div class="et"><span>5</span>Inspeção autônoma</div><div class="et"><span>6</span>Organização do local</div><div class="et"><span>7</span>Consolidação</div></div>
 <div class="ojt"><b>OJT em 3 passos</b> [A14 p9]: o supervisor faz e explica &rarr; o operador faz e é avaliado &rarr; repete até a aprovação.</div></div>
-  <footer class="ft"><div class="src">Fonte: programa do grupo; Ambev, Relato anual e de ESG 2022 (GRI 404-1); ABTD (2021); Medeiros (2025, p. 66, Tab. 4); Macarrão Junior (2026, aulas 13 e 14). Premissa P14.</div><div class="pg">14</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: programa do grupo; Ambev, Relato anual e de ESG 2022 (GRI 404-1); ABTD (2021); Medeiros (2025, p. 66, Tab. 4); Macarrão Junior (2026, aulas 13 e 14). Premissa P14.</div><div class="pg">15</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 13:50 de 15:00)</p><p>O treinamento tem 7 módulos e 26 horas por operador, igual à média do público operacional da Ambev em 2022. Segue as 7 etapas da manutenção autônoma e termina com treinamento no trabalho conduzido pelo supervisor, em três passos, com avaliação.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 14:00 de 15:00)</p><p>O treinamento tem 7 módulos e 26 horas por operador, igual à média do público operacional da Ambev em 2022. Segue as 7 etapas da manutenção autônoma e termina com treinamento no trabalho conduzido pelo supervisor, em três passos, com avaliação.</p></aside>
 </section>
-<section class="slide " id="s15" data-num="15">
+<section class="slide " id="s16" data-num="16">
   <header class="hd"><div class="eyebrow">Resultados esperados e conclusão</div><h2 class="title">Conclusão: restaurar, padronizar e controlar a ECX/DCX paga o programa</h2></header>
   <div class="body">
 <div class="h4">Metas de 12 meses</div>
@@ -935,41 +1028,41 @@ body.shot .hs .hs-n{animation:none}
   <div class="card"><div class="card-t">Próximos passos</div>
     <ul class="lst sm"><li>validar as premissas com a empresa (questionário, cotações)</li><li>restaurar a ECX/DCX e só então delegar ao operador</li><li>replicar o plano nas ECX/DCX das outras linhas</li></ul></div>
 </div></div>
-  <footer class="ft"><div class="src">Fonte: indicadores do sistema de controle (slide 12); Medeiros (2025, p. 51&ndash;54, 68&ndash;69); Gois e Ribeiro (2022, p. 26&ndash;32). Premissas P03, P08, P09, P11, P18.</div><div class="pg">15</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: indicadores do sistema de controle (slide 13); Medeiros (2025, p. 51&ndash;54, 68&ndash;69); Gois e Ribeiro (2022, p. 26&ndash;32). Premissas P03, P08, P09, P11, P18.</div><div class="pg">16</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 1:00</b> (acumulado 14:50 de 15:00)</p><p>Em 12 meses, a meta é levar a ECX a pelo menos 60% de disponibilidade e cortar 40% das falhas do posto, como a DCX já conseguiu na mesma planta. O ganho de 3 pontos de OAE vale cerca de R$ 4,7 milhões por ano a 25% da margem. As limitações são o caráter documental e as premissas, todas declaradas. O próximo passo é validar as premissas com a empresa e replicar o plano nas encaixotadoras das outras linhas. Obrigado.</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:50</b> (acumulado 14:50 de 15:00)</p><p>Em 12 meses, a meta é levar a ECX a pelo menos 60% de disponibilidade e cortar 40% das falhas do posto, como a DCX já conseguiu na mesma planta. O ganho de 3 pontos de OAE vale cerca de R$ 4,7 milhões por ano a 25% da margem. As limitações são o caráter documental e as premissas, todas declaradas. O próximo passo é validar as premissas com a empresa e replicar o plano nas encaixotadoras das outras linhas. Obrigado.</p></aside>
 </section>
-<section class="slide s-refs" id="s16" data-num="16">
+<section class="slide s-refs" id="s17" data-num="17">
   <header class="hd"><div class="eyebrow">Referências principais &middot; NBR 6023:2018</div><h2 class="title">Referências principais</h2></header>
-  <div class="body"><div class="refs"><p>AMBEV S.A. <b>Form 20-F</b>: annual report for the fiscal year ended December 31, 2024. Washington, DC: SEC, 2025. Disponível em: https://www.sec.gov/Archives/edgar/data/1565025/000129281425000831/abevform20f_2024.htm. Acesso em: 3 dez. 2026.</p><p>AMBEV S.A. <b>Relato anual e de ESG 2022</b>. São Paulo: Ambev, 2023.</p><p>AMBEV supply enca desenca ue4 PTP v2; ue5 limpeza lubrificacao v2; ue6 manutencao v3; ue9 trouble encaixotadora v2. [S. l.]: Paola Diaz Bilbao, 2020. 4 vídeos. Disponível em: https://www.youtube.com/watch?v=4cNxlCQVx-o; WoCublzDKSI; YV1YoSduUCo; x1IUsmWL0Dc. Acesso em: 3 dez. 2026.</p><p>ASSOCIAÇÃO BRASILEIRA DE TREINAMENTO E DESENVOLVIMENTO. <b>Panorama do treinamento no Brasil</b>: 2020/2021. São Paulo: ABTD, 2021.</p><p>CAIXA ECONÔMICA FEDERAL. <b>SINAPI</b>: cálculos e parâmetros. Apêndice 13: encargos sociais &ndash; Minas Gerais. Brasília, DF: CAIXA, 2026.</p><p>CINTRA, João Pedro Andrade. <b>Aplicação da metodologia PDCA para implementação de sistema de manutenção autônoma em linha de envase</b>. 2023. TCC (Graduação em Engenharia Mecânica) &ndash; Universidade Federal do Ceará, Fortaleza, 2023.</p><p>GOIS, Lucas Medeiros; RIBEIRO, Paulo Henrique Resende. <b>Análise da manutenção e gestão de uma linha em baixa performance para reverter o cenário</b>. 2022. TCC (Bacharelado em Engenharia Mecânica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2022.</p><p>GONÇALVES JUNIOR, Jairo José Modesto; RIBEIRO, Marcos Valério; FRANCO, Bruno Chaves. Custo de manutenção de ativos numa óptica operacional e estratégica no ambiente industrial. <i>In</i>: SEGeT, 12., 2015, Resende. <b>Anais</b> [...]. Resende: AEDB, 2015.</p><p>KARDEC, Alan; NASCIF, Júlio. <b>Manutenção</b>: função estratégica. 3. ed. Rio de Janeiro: Qualitymark, 2009.</p><p>MACARRÃO JUNIOR, Leonardo. <b>Gestão da manutenção</b>: aulas 01 a 14. São Paulo: Faculdade ESEG, 2026. Notas de aula.</p><p>MEDEIROS, Guilherme Henrique Silva. <b>Análise e melhoria da manutenção autônoma em uma linha de envase de bebidas</b>. 2025. TCC (Bacharelado em Engenharia Elétrica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2025.</p><p>PONTOS quentes em um painel elétrico! Aplicação da termografia! [S. l.]: Mundo da Elétrica, 2015. 1 vídeo (5 min). Disponível em: https://www.youtube.com/watch?v=SupLwk3Nr6Q. Acesso em: 3 dez. 2026.</p><p>SALÁRIO. <b>Técnico de manutenção industrial (CBO 3131-20)</b>. [S. l.]: Portal Salário, 2026. Dados do Novo CAGED.</p><p>SANDIM, Rafael Gomes. <b>A engenharia de manutenção e confiabilidade</b>: um estudo de caso real. 2021. TCC (Graduação em Engenharia Elétrica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2021.</p><p>SANTOS, Giuliana Maria Pamplona Marques dos. <b>A eficiência global de equipamentos (OEE) na indústria de bebidas</b>. 2008. Monografia (Especialização em Engenharia de Produção) &ndash; Universidade Federal do Ceará, Fortaleza, 2008.</p><p>SILVA, Kleber Vieira da. <b>Utilização de tecnologias da indústria 4.0 para manutenção</b>: estudo de caso em uma linha de envase de bebidas. 2023. TCC (Bacharelado em Engenharia Mecânica) &ndash; Universidade Federal de Pernambuco, Recife, 2023.</p><p>TRIBUNAL REGIONAL FEDERAL DA 2&ordf; REGIÃO. <b>Estimativa de preços</b>: cálculo do fator &ldquo;K&rdquo; &ndash; metodologia do TCU. Rio de Janeiro: TRF2, 2026.</p><p>XAVIER, Vitor Moreira. <b>Proposta de implantação da manutenção preventiva em um estaleiro do estado do Ceará</b>. 2015. TCC (Graduação em Engenharia de Produção Mecânica) &ndash; Universidade Federal do Ceará, Fortaleza, 2015.</p><p>XENOS, Harilaus G. <b>Gerenciando a manutenção produtiva</b>. Belo Horizonte: DG, 2004.</p></div></div>
-  <footer class="ft"><div class="src">Lista completa, com links e datas de acesso, nas Referências do relatório.</div><div class="pg">16</div><span class="logo"></span></footer>
+  <div class="body"><div class="refs"><p>AMBEV S.A. <b>Form 20-F</b>: annual report for the fiscal year ended December 31, 2024. Washington, DC: SEC, 2025. Disponível em: https://www.sec.gov/Archives/edgar/data/1565025/000129281425000831/abevform20f_2024.htm. Acesso em: 3 dez. 2026.</p><p>AMBEV S.A. <b>Relato anual e de ESG 2022</b>. São Paulo: Ambev, 2023.</p><p>AMBEV supply enca desenca ue1 overview v2; ue4 PTP v2; ue5 limpeza lubrificacao v2; ue6 manutencao v3; ue9 trouble encaixotadora v2. [S. l.]: Paola Diaz Bilbao, 2020. 5 vídeos. Disponível em: https://www.youtube.com/watch?v=6e-hDKcO1i8; 4cNxlCQVx-o; WoCublzDKSI; YV1YoSduUCo; x1IUsmWL0Dc. Acesso em: 3 dez. 2026.</p><p>ASSOCIAÇÃO BRASILEIRA DE TREINAMENTO E DESENVOLVIMENTO. <b>Panorama do treinamento no Brasil</b>: 2020/2021. São Paulo: ABTD, 2021.</p><p>CAIXA ECONÔMICA FEDERAL. <b>SINAPI</b>: cálculos e parâmetros. Apêndice 13: encargos sociais &ndash; Minas Gerais. Brasília, DF: CAIXA, 2026.</p><p>CINTRA, João Pedro Andrade. <b>Aplicação da metodologia PDCA para implementação de sistema de manutenção autônoma em linha de envase</b>. 2023. TCC (Graduação em Engenharia Mecânica) &ndash; Universidade Federal do Ceará, Fortaleza, 2023.</p><p>GOIS, Lucas Medeiros; RIBEIRO, Paulo Henrique Resende. <b>Análise da manutenção e gestão de uma linha em baixa performance para reverter o cenário</b>. 2022. TCC (Bacharelado em Engenharia Mecânica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2022.</p><p>GONÇALVES JUNIOR, Jairo José Modesto; RIBEIRO, Marcos Valério; FRANCO, Bruno Chaves. Custo de manutenção de ativos numa óptica operacional e estratégica no ambiente industrial. <i>In</i>: SEGeT, 12., 2015, Resende. <b>Anais</b> [...]. Resende: AEDB, 2015.</p><p>KARDEC, Alan; NASCIF, Júlio. <b>Manutenção</b>: função estratégica. 3. ed. Rio de Janeiro: Qualitymark, 2009.</p><p>MACARRÃO JUNIOR, Leonardo. <b>Gestão da manutenção</b>: aulas 01 a 14. São Paulo: Faculdade ESEG, 2026. Notas de aula.</p><p>MEDEIROS, Guilherme Henrique Silva. <b>Análise e melhoria da manutenção autônoma em uma linha de envase de bebidas</b>. 2025. TCC (Bacharelado em Engenharia Elétrica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2025.</p><p>PONTOS quentes em um painel elétrico! Aplicação da termografia! [S. l.]: Mundo da Elétrica, 2015. 1 vídeo (5 min). Disponível em: https://www.youtube.com/watch?v=SupLwk3Nr6Q. Acesso em: 3 dez. 2026.</p><p>SALÁRIO. <b>Técnico de manutenção industrial (CBO 3131-20)</b>. [S. l.]: Portal Salário, 2026. Dados do Novo CAGED.</p><p>SANDIM, Rafael Gomes. <b>A engenharia de manutenção e confiabilidade</b>: um estudo de caso real. 2021. TCC (Graduação em Engenharia Elétrica) &ndash; Universidade Federal de Uberlândia, Uberlândia, 2021.</p><p>SANTOS, Giuliana Maria Pamplona Marques dos. <b>A eficiência global de equipamentos (OEE) na indústria de bebidas</b>. 2008. Monografia (Especialização em Engenharia de Produção) &ndash; Universidade Federal do Ceará, Fortaleza, 2008.</p><p>SILVA, Kleber Vieira da. <b>Utilização de tecnologias da indústria 4.0 para manutenção</b>: estudo de caso em uma linha de envase de bebidas. 2023. TCC (Bacharelado em Engenharia Mecânica) &ndash; Universidade Federal de Pernambuco, Recife, 2023.</p><p>TRIBUNAL REGIONAL FEDERAL DA 2&ordf; REGIÃO. <b>Estimativa de preços</b>: cálculo do fator &ldquo;K&rdquo; &ndash; metodologia do TCU. Rio de Janeiro: TRF2, 2026.</p><p>XAVIER, Vitor Moreira. <b>Proposta de implantação da manutenção preventiva em um estaleiro do estado do Ceará</b>. 2015. TCC (Graduação em Engenharia de Produção Mecânica) &ndash; Universidade Federal do Ceará, Fortaleza, 2015.</p><p>XENOS, Harilaus G. <b>Gerenciando a manutenção produtiva</b>. Belo Horizonte: DG, 2004.</p></div></div>
+  <footer class="ft"><div class="src">Lista completa, com links e datas de acesso, nas Referências do relatório.</div><div class="pg">17</div><span class="logo"></span></footer>
   
-  <aside class="notes"><p class="nt-t"><b>Tempo: 0:10</b> (acumulado 15:00 de 15:00)</p><p>As referências completas estão no relatório. [Abrir para perguntas; os deep-dives dos slides 5, 6 e 8 ficam à mão.]</p></aside>
+  <aside class="notes"><p class="nt-t"><b>Tempo: 0:10</b> (acumulado 15:00 de 15:00)</p><p>As referências completas estão no relatório. [Abrir para perguntas; os deep-dives dos slides 6, 7 e 9 ficam à mão.]</p></aside>
 </section>
-<section class="slide dd-s" id="d05" data-num="5&#9656;">
-  <header class="hd"><div class="eyebrow">Deep-dive do slide 5</div><h2 class="title">Matriz GUT completa: 7 pontos de melhoria</h2></header>
-  <div class="body"><button class="back" data-go="s05">&larr; voltar ao slide 5</button>
+<section class="slide dd-s" id="d06" data-num="6&#9656;">
+  <header class="hd"><div class="eyebrow">Deep-dive do slide 6</div><h2 class="title">Matriz GUT completa: 7 pontos de melhoria</h2></header>
+  <div class="body"><button class="back" data-go="s06">&larr; voltar ao slide 6</button>
 <table class="full"><tr><th class="r">#</th><th>Problema</th><th class="r">G</th><th class="r">U</th><th class="r">T</th><th class="r">G&times;U&times;T</th><th>Fonte do dado</th></tr><tr><td class="r">1</td><td>Disponibilidade da ECX/DCX de 45–55% (pior posto da linha)</td><td class="r">5</td><td class="r">5</td><td class="r">4</td><td class="r"><b>100</b></td><td class="src2">Medeiros (2025), p. 51–53</td></tr><tr><td class="r">2</td><td>Aderência ao plano de manutenção de 67,69% (95 ordens pendentes)</td><td class="r">4</td><td class="r">4</td><td class="r">4</td><td class="r"><b>64</b></td><td class="src2">Gois e Ribeiro (2022), p. 26</td></tr><tr><td class="r">3</td><td>Parada semanal sem programação definida; CIL esquecido</td><td class="r">4</td><td class="r">4</td><td class="r">3</td><td class="r"><b>48</b></td><td class="src2">Medeiros (2025), p. 55</td></tr><tr><td class="r">4</td><td>OS corretivas crescentes: 612 (2018) → 996 (2021)</td><td class="r">4</td><td class="r">3</td><td class="r">4</td><td class="r"><b>48</b></td><td class="src2">Gois e Ribeiro (2022), p. 23</td></tr><tr><td class="r">5</td><td>Orçamento de jan/22 estourado em 35,7% na linha</td><td class="r">3</td><td class="r">4</td><td class="r">3</td><td class="r"><b>36</b></td><td class="src2">Gois e Ribeiro (2022), p. 27</td></tr><tr><td class="r">6</td><td>MTTR da linha piorou: 23,8 → 26,4 min</td><td class="r">3</td><td class="r">3</td><td class="r">3</td><td class="r"><b>27</b></td><td class="src2">Medeiros (2025), p. 54, 69</td></tr><tr><td class="r">7</td><td>Garrafas tombadas e cacos nas guias (qualidade e segurança)</td><td class="r">4</td><td class="r">3</td><td class="r">2</td><td class="r"><b>24</b></td><td class="src2">Treinamento técnico Ambev (V11)</td></tr></table>
 <p class="ts">Escala de 1 a 5 em gravidade (G), urgência (U) e tendência (T); nota = G &times; U &times; T, máximo 125. Atribuição das notas: avaliação do grupo.</p></div>
-  <footer class="ft"><div class="src">Fonte: dados de Medeiros (2025, p. 51&ndash;55, 69), Gois e Ribeiro (2022, p. 23&ndash;27) e treinamento técnico Ambev (V11); notas G, U e T do grupo.</div><div class="pg">5&#9656;</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: dados de Medeiros (2025, p. 51&ndash;55, 69), Gois e Ribeiro (2022, p. 23&ndash;27) e treinamento técnico Ambev (V11); notas G, U e T do grupo.</div><div class="pg">6&#9656;</div><span class="logo"></span></footer>
   
   <aside class="notes"><p class="nt-t"><b>Deep-dive:</b> só se houver pergunta; não conta no tempo.</p><p>Matriz completa. Os três primeiros (disponibilidade, aderência ao plano e programação da parada) definem o programa; os demais são tratados por consequência.</p></aside>
 </section>
-<section class="slide dd-s" id="d06" data-num="6&#9656;">
-  <header class="hd"><div class="eyebrow">Deep-dive do slide 6</div><h2 class="title">Tab. 7.2 completa: grau de importância das 10 máquinas</h2></header>
-  <div class="body"><button class="back" data-go="s06">&larr; voltar ao slide 6</button>
+<section class="slide dd-s" id="d07" data-num="7&#9656;">
+  <header class="hd"><div class="eyebrow">Deep-dive do slide 7</div><h2 class="title">Tab. 7.2 completa: grau de importância das 10 máquinas</h2></header>
+  <div class="body"><button class="back" data-go="s07">&larr; voltar ao slide 7</button>
 <table class="full t72"><tr><th class="">máquina</th><th class="r">DM média set-out/24 (%)</th><th class="r">falhas/mês média</th><th class="r">produção ×</th><th class="r">qualidade/seg./amb. ×</th><th class="r">deterioração ×</th><th class="r">utilização ×</th><th class="r">grupo ×</th><th class="r">pontos</th><th class="r">grau</th></tr><tr class="hl"><td class="">ECX</td><td class="r">46,60</td><td class="r">5.402</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">100</td><td class="r">I</td></tr><tr class=""><td class="">PL1</td><td class="r">52,10</td><td class="r">5.848</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">90</td><td class="r">I</td></tr><tr class="hl"><td class="">DCX</td><td class="r">52,30</td><td class="r">4.510</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">90</td><td class="r">I</td></tr><tr class=""><td class="">ECH</td><td class="r">76,70</td><td class="r">2.214</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">90</td><td class="r">I</td></tr><tr class=""><td class="">UIP</td><td class="r">92,00</td><td class="r">1.220</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">86</td><td class="r">I</td></tr><tr class=""><td class="">PZ</td><td class="r">99,70</td><td class="r">15</td><td class="r">1,00</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">86</td><td class="r">I</td></tr><tr class=""><td class="">DPL1</td><td class="r">61,30</td><td class="r">2.784</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">80</td><td class="r">I</td></tr><tr class=""><td class="">LGF</td><td class="r">81,80</td><td class="r">1.374</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">78</td><td class="r">II</td></tr><tr class=""><td class="">ROT1</td><td class="r">72,30</td><td class="r">1.242</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">73</td><td class="r">II</td></tr><tr class=""><td class="">ROT2</td><td class="r">75,20</td><td class="r">1.122</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,50</td><td class="r">1,00</td><td class="r">0,30</td><td class="r">73</td><td class="r">II</td></tr></table>
 <p class="ts"><b>Regras de pontuação do grupo:</b> produção ×1,0 se em série (rotuladoras em paralelo ×0,5); qualidade ×1,0 se a falha afeta produto/segurança diretamente; deterioração por DM (&lt;60% grande, 60–85% médio, &gt;85% pequeno); utilização ≥90% (24×7) para todas; grupo de trabalho ×1,0 se &gt;4.000 falhas/mês, ×0,5 se &gt;1.500, senão ×0,3.</p></div>
-  <footer class="ft"><div class="src">Fonte: critérios da Tab. 7.2 [A08 p8]; DM e falhas: Medeiros (2025, p. 51&ndash;53), média set&ndash;out/24; fatores atribuídos pelo grupo.</div><div class="pg">6&#9656;</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: critérios da Tab. 7.2 [A08 p8]; DM e falhas: Medeiros (2025, p. 51&ndash;53), média set&ndash;out/24; fatores atribuídos pelo grupo.</div><div class="pg">7&#9656;</div><span class="logo"></span></footer>
   
   <aside class="notes"><p class="nt-t"><b>Deep-dive:</b> só se houver pergunta; não conta no tempo.</p><p>Tabela completa. A ECX é a única com 100 pontos; PL1, DCX e ECH empatam em 90. A DCX entra com a ECX porque formam o mesmo posto operário.</p></aside>
 </section>
-<section class="slide dd-s s-plano" id="d08" data-num="8&#9656;">
-  <header class="hd"><div class="eyebrow">Deep-dive do slide 8</div><h2 class="title">Plano padronizado completo da ECX/DCX</h2></header>
-  <div class="body"><button class="back" data-go="s08">&larr; voltar ao slide 8</button>
+<section class="slide dd-s s-plano" id="d09" data-num="9&#9656;">
+  <header class="hd"><div class="eyebrow">Deep-dive do slide 9</div><h2 class="title">Plano padronizado completo da ECX/DCX</h2></header>
+  <div class="body"><button class="back" data-go="s09">&larr; voltar ao slide 9</button>
 <table class="full plano"><tr><th class="">componente</th><th class="">tarefa</th><th class="">tipo</th><th class="">responsável</th><th class="">frequência</th><th class="r">duração (min)</th><th class="r">pessoas</th><th class="r">HH/mês (ECX+DCX)</th><th class="">critério</th></tr><tr class="t-aut"><td class="">Mesa e guias de garrafas</td><td class="">Retirar cacos, tampas e restos de rótulo das guias e mesas</td><td class="">Autônoma</td><td class="">Operador</td><td class="">A cada turno</td><td class="r">10</td><td class="r">1</td><td class="r">30,00</td><td class="">Guias livres; sem garrafa tombada</td></tr><tr class="t-aut"><td class="">Cabeçote de tulipas</td><td class="">Inspeção visual das tulipas/garras (rasgo, deformação, falta)</td><td class="">Autônoma</td><td class="">Operador</td><td class="">A cada turno</td><td class="r">5</td><td class="r">1</td><td class="r">15,00</td><td class="">Nenhuma tulipa rasgada; trocar ou abrir nota SAP</td></tr><tr class="t-det"><td class="">Sensores</td><td class="">Teste dos sensores de garrafa caída e de caixa incompleta com peça-teste</td><td class="">Detectiva</td><td class="">Operador</td><td class="">A cada turno</td><td class="r">5</td><td class="r">1</td><td class="r">15,00</td><td class="">Caixa incompleta deve ir ao refugo</td></tr><tr class="t-det"><td class="">Proteções NR-12</td><td class="">Teste dos intertravamentos das portas e da parada de emergência</td><td class="">Detectiva</td><td class="">Operador</td><td class="">Diária</td><td class="r">5</td><td class="r">1</td><td class="r">5,00</td><td class="">Máquina para ao abrir a porta</td></tr><tr class="t-aut"><td class="">Ar comprimido</td><td class="">Conferir pressão no manômetro e drenar o filtro do FRL</td><td class="">Autônoma</td><td class="">Operador</td><td class="">Diária</td><td class="r">5</td><td class="r">1</td><td class="r">5,00</td><td class="">Pressão na faixa marcada; sem água no copo</td></tr><tr class="t-aut"><td class="">Transportadores de caixas</td><td class="">Lubrificar correntes e reapertar guias (pontos sem contato com produto)</td><td class="">Autônoma</td><td class="">Operador</td><td class="">Semanal</td><td class="r">30</td><td class="r">1</td><td class="r">4,00</td><td class="">Correntes lubrificadas; guias firmes</td></tr><tr class="t-prv"><td class="">Cabeçote e placas-guia</td><td class="">Inspeção detalhada e troca das placas-guia e tulipas fora do critério</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Semanal (parada)</td><td class="r">60</td><td class="r">2</td><td class="r">16,00</td><td class="">Desgaste dentro do limite do fabricante</td></tr><tr class="t-prv"><td class="">Pórtico / eixos</td><td class="">Tensão e alinhamento de correias dentadas e correntes; folga de cames e rolamentos</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Semanal (parada)</td><td class="r">45</td><td class="r">2</td><td class="r">12,00</td><td class="">Tensão e folga dentro do padrão</td></tr><tr class="t-prv"><td class="">Mancais e guias lineares</td><td class="">Lubrificação de mancais e guias lineares do pórtico</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Semanal (parada)</td><td class="r">30</td><td class="r">1</td><td class="r">4,00</td><td class="">Graxa especificada; sem ruído</td></tr><tr class="t-prv"><td class="">Pneumática</td><td class="">Inspeção de cilindros, válvulas e mangueiras; caça a vazamentos de ar</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Mensal</td><td class="r">60</td><td class="r">1</td><td class="r">2,00</td><td class="">Sem vazamento audível</td></tr><tr class="t-prv"><td class="">Painel elétrico</td><td class="">Limpeza, reaperto de bornes e inspeção visual</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Mensal</td><td class="r">45</td><td class="r">1</td><td class="r">1,50</td><td class="">Bornes firmes; sem aquecimento</td></tr><tr class="t-prd"><td class="">Painel e motores</td><td class="">Termografia do painel e dos motores</td><td class="">Preditiva</td><td class="">Terceiro</td><td class="">Trimestral</td><td class="r">60</td><td class="r">1</td><td class="r">0,67</td><td class="">ΔT &lt; 10 °C entre fases</td></tr><tr class="t-prd"><td class="">Motorredutores</td><td class="">Análise de vibração (rota) e de óleo dos redutores</td><td class="">Preditiva</td><td class="">Terceiro</td><td class="">Trimestral</td><td class="r">90</td><td class="r">1</td><td class="r">1,00</td><td class="">Vibração e óleo dentro dos alarmes</td></tr><tr class="t-prv"><td class="">Correias e rolamentos</td><td class="">Troca programada de correias dentadas e rolamentos críticos</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Semestral</td><td class="r">240</td><td class="r">2</td><td class="r">2,67</td><td class="">Troca por tempo (desgaste conhecido)</td></tr><tr class="t-prv"><td class="">Cabeçote completo</td><td class="">Revisão geral do cabeçote (vedações, cilindros, tulipas)</td><td class="">Preventiva</td><td class="">Manutenção</td><td class="">Anual</td><td class="r">480</td><td class="r">2</td><td class="r">2,67</td><td class="">Recondicionar ou trocar</td></tr></table>
 <p class="ts">Total: 15 tarefas; HH/mês: operador 74,0, manutenção 40,8, terceiro 1,7.</p></div>
-  <footer class="ft"><div class="src">Fonte: plano do grupo (apêndice A do relatório); divisão Produção &times; Manutenção [A12 p15]; restrição sanitária [A12 p16].</div><div class="pg">8&#9656;</div><span class="logo"></span></footer>
+  <footer class="ft"><div class="src">Fonte: plano do grupo (apêndice A do relatório); divisão Produção &times; Manutenção [A12 p15]; restrição sanitária [A12 p16].</div><div class="pg">9&#9656;</div><span class="logo"></span></footer>
   
   <aside class="notes"><p class="nt-t"><b>Deep-dive:</b> só se houver pergunta; não conta no tempo.</p><p>Plano completo, com componente, tarefa, tipo, responsável, frequência, duração, pessoas, carga mensal e critério de aceitação.</p></aside>
 </section>
@@ -982,7 +1075,7 @@ body.shot .hs .hs-n{animation:none}
 
 <script>
 (function(){
-  var ORDER=["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14", "s15", "s16"], PARENT={"d05": "s05", "d06": "s06", "d08": "s08"}, MAQ={"DPL1": {"nome": "Despaletizadora", "st": "aten", "dm": "61,3", "dms": "61,38", "dmo": "61,23", "fs": "2.776", "fo": "2.792", "grau": "I", "pts": "80", "lk": false}, "DCX": {"nome": "Desencaixotadora", "st": "crit", "dm": "52,3", "dms": "55,06", "dmo": "49,55", "fs": "4.527", "fo": "4.492", "grau": "I", "pts": "90", "lk": true}, "LGF": {"nome": "Lavadora de garrafas", "st": "aten", "dm": "81,8", "dms": "80,91", "dmo": "82,69", "fs": "1.355", "fo": "1.394", "grau": "II", "pts": "78", "lk": false}, "UIP": {"nome": "Inspetor eletrônico", "st": "ok", "dm": "92,0", "dms": "92,41", "dmo": "91,68", "fs": "1.345", "fo": "1.094", "grau": "I", "pts": "86", "lk": false}, "ECH": {"nome": "Enchedora", "st": "aten", "dm": "76,7", "dms": "79,53", "dmo": "73,89", "fs": "2.066", "fo": "2.361", "grau": "I", "pts": "90", "lk": false}, "PZ": {"nome": "Pasteurizador", "st": "ok", "dm": "99,7", "dms": "99,70", "dmo": "99,61", "fs": "9", "fo": "21", "grau": "I", "pts": "86", "lk": false}, "ROT1": {"nome": "Rotuladora 1", "st": "aten", "dm": "72,3", "dms": "75,28", "dmo": "69,27", "fs": "1.256", "fo": "1.227", "grau": "II", "pts": "73", "lk": false}, "ROT2": {"nome": "Rotuladora 2", "st": "aten", "dm": "75,2", "dms": "75,95", "dmo": "74,45", "fs": "1.130", "fo": "1.115", "grau": "II", "pts": "73", "lk": false}, "ECX": {"nome": "Encaixotadora", "st": "crit", "dm": "46,6", "dms": "48,09", "dmo": "45,07", "fs": "5.759", "fo": "5.044", "grau": "I", "pts": "100", "lk": true}, "PL1": {"nome": "Paletizadora", "st": "crit", "dm": "52,1", "dms": "50,65", "dmo": "53,59", "fs": "5.961", "fo": "5.734", "grau": "I", "pts": "90", "lk": false}};
+  var ORDER=["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17"], PARENT={"d06": "s06", "d07": "s07", "d09": "s09"}, MAQ={"DPL1": {"nome": "Despaletizadora", "st": "aten", "dm": "61,3", "dms": "61,38", "dmo": "61,23", "fs": "2.776", "fo": "2.792", "grau": "I", "pts": "80", "lk": false}, "DCX": {"nome": "Desencaixotadora", "st": "crit", "dm": "52,3", "dms": "55,06", "dmo": "49,55", "fs": "4.527", "fo": "4.492", "grau": "I", "pts": "90", "lk": true}, "LGF": {"nome": "Lavadora de garrafas", "st": "aten", "dm": "81,8", "dms": "80,91", "dmo": "82,69", "fs": "1.355", "fo": "1.394", "grau": "II", "pts": "78", "lk": false}, "UIP": {"nome": "Inspetor eletrônico", "st": "ok", "dm": "92,0", "dms": "92,41", "dmo": "91,68", "fs": "1.345", "fo": "1.094", "grau": "I", "pts": "86", "lk": false}, "ECH": {"nome": "Enchedora", "st": "aten", "dm": "76,7", "dms": "79,53", "dmo": "73,89", "fs": "2.066", "fo": "2.361", "grau": "I", "pts": "90", "lk": false}, "PZ": {"nome": "Pasteurizador", "st": "ok", "dm": "99,7", "dms": "99,70", "dmo": "99,61", "fs": "9", "fo": "21", "grau": "I", "pts": "86", "lk": false}, "ROT1": {"nome": "Rotuladora 1", "st": "aten", "dm": "72,3", "dms": "75,28", "dmo": "69,27", "fs": "1.256", "fo": "1.227", "grau": "II", "pts": "73", "lk": false}, "ROT2": {"nome": "Rotuladora 2", "st": "aten", "dm": "75,2", "dms": "75,95", "dmo": "74,45", "fs": "1.130", "fo": "1.115", "grau": "II", "pts": "73", "lk": false}, "ECX": {"nome": "Encaixotadora", "st": "crit", "dm": "46,6", "dms": "48,09", "dmo": "45,07", "fs": "5.759", "fo": "5.044", "grau": "I", "pts": "100", "lk": true}, "PL1": {"nome": "Paletizadora", "st": "crit", "dm": "52,1", "dms": "50,65", "dmo": "53,59", "fs": "5.961", "fo": "5.734", "grau": "I", "pts": "90", "lk": false}}, MAPA='s04', TIPOS='s05';
   document.documentElement.classList.add('js');
   var slides={}; Array.prototype.forEach.call(document.querySelectorAll('.slide'),function(s){slides[s.id]=s;});
   var stage=document.getElementById('stage'), cur=null;
@@ -998,6 +1091,28 @@ body.shot .hs .hs-n{animation:none}
     var pr=document.getElementById('prog'); if(pr) pr.style.width=(100*idx/(ORDER.length-1))+'%';
     var nb=document.getElementById('notesbox'); var a=slides[id].querySelector('aside.notes'); if(nb) nb.innerHTML=a?a.innerHTML:'';
     if(!shot && location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+    vinSync();
+  }
+  /* ---- vídeo inline (slide "A máquina"): pausa ao sair; na variante pública, iframe criado ao entrar e removido ao sair ---- */
+  function vinSync(){
+    Array.prototype.forEach.call(document.querySelectorAll('.vin'),function(w){
+      var on=!!(cur&&slides[cur].contains(w)), v=w.querySelector('video'), y=w.getAttribute('data-yt'), f=w.querySelector('iframe');
+      if(v&&!on) v.pause();
+      if(y){
+        if(on&&!f&&!shot){ f=document.createElement('iframe'); f.src=y; f.title='Vídeo no YouTube';
+          f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+          f.setAttribute('allowfullscreen',''); f.setAttribute('referrerpolicy','strict-origin-when-cross-origin'); w.appendChild(f); }
+        if(!on&&f) w.removeChild(f);
+      }
+    });
+  }
+  function playInline(w){
+    var v=w.querySelector('video'); if(!v) return;
+    if(!v.getAttribute('src')){ v.src=vurl(w.getAttribute('data-vin'));
+      v.addEventListener('play',function(){w.classList.add('playing');});
+      v.addEventListener('pause',function(){w.classList.remove('playing');});
+      v.addEventListener('ended',function(){w.classList.remove('playing');}); }
+    v.controls=true; w.classList.add('started'); v.play();
   }
   function go(id){ if(slides[id]) show(id); }
   function next(){ var p=PARENT[cur]; var i=ORDER.indexOf(p||cur); if(p){go(ORDER[Math.min(i+1,ORDER.length-1)]);return;} if(i<ORDER.length-1) go(ORDER[i+1]); }
@@ -1010,13 +1125,13 @@ body.shot .hs .hs-n{animation:none}
       '<div class="mp-grid"><div><div class="k">DM set/24</div><div class="v">'+d.dms+'%</div></div><div><div class="k">DM out/24</div><div class="v">'+d.dmo+'%</div></div>'+
       '<div><div class="k">falhas/mês set/24</div><div class="v">'+d.fs+'</div></div><div><div class="k">falhas/mês out/24</div><div class="v">'+d.fo+'</div></div></div>'+
       '<div class="mp-src">Medeiros (2025, p. 51&ndash;53). Grau e pontos: Tab. 7.2 do grupo.</div>'+
-      (d.lk?'<button class="mp-go" data-go="s04">ver manutenção na '+m+' &rarr;</button>':'');
+      (d.lk?'<button class="mp-go" data-go="'+TIPOS+'">ver manutenção na '+m+' &rarr;</button>':'');
   }
   Array.prototype.forEach.call(document.querySelectorAll('.mq'),function(g){
     var m=g.getAttribute('data-m');
     g.addEventListener('mouseenter',function(){panelFor(m);});
     g.addEventListener('mouseleave',function(){ if(pinned) panelFor(pinned); else panel.innerHTML=panelDefault; });
-    g.addEventListener('click',function(){ if(MAQ[m].lk){go('s04');return;} Array.prototype.forEach.call(document.querySelectorAll('.mq.sel'),function(x){x.classList.remove('sel');}); g.classList.add('sel'); pinned=m; panelFor(m); });
+    g.addEventListener('click',function(){ if(MAQ[m].lk){go(TIPOS);return;} Array.prototype.forEach.call(document.querySelectorAll('.mq.sel'),function(x){x.classList.remove('sel');}); g.classList.add('sel'); pinned=m; panelFor(m); });
     g.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();g.dispatchEvent(new Event('click'));} });
   });
   /* ---- modal de vídeo ---- */
@@ -1042,7 +1157,8 @@ body.shot .hs .hs-n{animation:none}
     modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
   function modalOpen(){ return modal&&modal.classList.contains('open'); }
   document.addEventListener('click',function(e){
-    var t=e.target.closest('[data-hs]'); if(t){openModal(t.getAttribute('data-hs'));return;}
+    var t=e.target.closest('.vplay'); if(t){playInline(t.closest('.vin'));return;}
+    t=e.target.closest('[data-hs]'); if(t){openModal(t.getAttribute('data-hs'));return;}
     t=e.target.closest('[data-go]'); if(t){e.preventDefault();go(t.getAttribute('data-go'));return;}
     if(e.target.closest('.mclose')||e.target===modal){closeModal();return;}
   });
@@ -1058,13 +1174,13 @@ body.shot .hs .hs-n{animation:none}
     else if(k==='End'){e.preventDefault();go(ORDER[ORDER.length-1]);}
     else if(k==='f'||k==='F'){ if(!document.fullscreenElement) document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen(); else document.exitFullscreen(); }
     else if(k==='n'||k==='N'){document.body.classList.toggle('show-notes');}
-    else if(k==='m'||k==='M'){go('s03');}
+    else if(k==='m'||k==='M'){go(MAPA);}
   });
   /* ---- barra de navegação ---- */
   var hideT; function poke(){document.body.classList.add('ui-on');clearTimeout(hideT);hideT=setTimeout(function(){document.body.classList.remove('ui-on');},2500);}
   document.addEventListener('mousemove',poke);
   var bp=document.getElementById('bprev'),bn=document.getElementById('bnext'),bm=document.getElementById('bmap'),bno=document.getElementById('bnotes'),bf=document.getElementById('bfull');
-  bp&&bp.addEventListener('click',prev); bn&&bn.addEventListener('click',next); bm&&bm.addEventListener('click',function(){go('s03');});
+  bp&&bp.addEventListener('click',prev); bn&&bn.addEventListener('click',next); bm&&bm.addEventListener('click',function(){go(MAPA);});
   bno&&bno.addEventListener('click',function(){document.body.classList.toggle('show-notes');});
   bf&&bf.addEventListener('click',function(){ if(!document.fullscreenElement) document.documentElement.requestFullscreen(); else document.exitFullscreen(); });
   window.addEventListener('resize',fit);
@@ -1078,11 +1194,12 @@ body.shot .hs .hs-n{animation:none}
       var s=slides[id], sr=s.getBoundingClientRect(), items=[];
       function rect(el){var r=el.getBoundingClientRect();return {x:Math.round(r.left-sr.left),y:Math.round(r.top-sr.top),w:Math.round(r.width),h:Math.round(r.height)};}
       each.call(s.querySelectorAll('[data-go]'),function(el){ if(el.closest('.mpanel')) return; var o=rect(el); o.alvo=el.getAttribute('data-go'); o.rotulo=el.textContent.replace(/\s+/g,' ').trim(); items.push(o); });
-      each.call(s.querySelectorAll('.mq.lk'),function(el){ var o=rect(el); o.alvo='s04'; o.rotulo=el.getAttribute('data-m'); items.push(o); });
+      each.call(s.querySelectorAll('.mq.lk'),function(el){ var o=rect(el); o.alvo=TIPOS; o.rotulo=el.getAttribute('data-m'); items.push(o); });
       each.call(s.querySelectorAll('.hs,.tl'),function(el){ var k=el.getAttribute('data-hs'), mc=s.querySelector('.mc[data-k="'+k+'"]'), lb=el.querySelector('.hs-l')||el.querySelector('b'); var o=rect(el); o.video=mc.getAttribute('data-v')+'.mp4'; o.rotulo=lb?lb.textContent.trim():k; items.push(o); });
       var a=s.querySelector('aside.notes'), t=s.querySelector('h2.title')||s.querySelector('h1');
       var ps=a?Array.prototype.map.call(a.querySelectorAll('p'),function(p){return p.textContent.replace(/\s+/g,' ').trim();}):[];
       out[id]={titulo:t?t.textContent.replace(/\s+/g,' ').trim():'', notas:ps.join('\n'), hotspots:items};
+      var vi=s.querySelector('.vin[data-arquivo]'); if(vi){ var vr=rect(vi); vr.arquivo=vi.getAttribute('data-arquivo'); vr.poster=vi.getAttribute('data-poster'); out[id].video_inline=vr; }
     });
     var o=document.createElement('script'); o.type='application/json'; o.id='measure-out'; o.textContent=JSON.stringify(out); document.body.appendChild(o); return;
   }
