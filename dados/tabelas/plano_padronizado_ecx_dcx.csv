@@ -1,0 +1,16 @@
+﻿componente;tarefa;tipo;responsável;frequência;duração (min);pessoas;HH/mês (ECX+DCX);critério
+Mesa e guias de garrafas;Retirar cacos, tampas e restos de rótulo das guias e mesas;Autônoma;Operador;A cada turno;10;1;30,00;"Guias livres; sem garrafa tombada"
+Cabeçote de tulipas;Inspeção visual das tulipas/garras (rasgo, deformação, falta);Autônoma;Operador;A cada turno;5;1;15,00;"Nenhuma tulipa rasgada; trocar ou abrir nota SAP"
+Sensores;Teste dos sensores de garrafa caída e de caixa incompleta com peça-teste;Detectiva;Operador;A cada turno;5;1;15,00;Caixa incompleta deve ir ao refugo
+Proteções NR-12;Teste dos intertravamentos das portas e da parada de emergência;Detectiva;Operador;Diária;5;1;5,00;Máquina para ao abrir a porta
+Ar comprimido;Conferir pressão no manômetro e drenar o filtro do FRL;Autônoma;Operador;Diária;5;1;5,00;"Pressão na faixa marcada; sem água no copo"
+Transportadores de caixas;Lubrificar correntes e reapertar guias (pontos sem contato com produto);Autônoma;Operador;Semanal;30;1;4,00;"Correntes lubrificadas; guias firmes"
+Cabeçote e placas-guia;Inspeção detalhada e troca das placas-guia e tulipas fora do critério;Preventiva;Manutenção;Semanal (parada);60;2;16,00;Desgaste dentro do limite do fabricante
+Pórtico / eixos;"Tensão e alinhamento de correias dentadas e correntes; folga de cames e rolamentos";Preventiva;Manutenção;Semanal (parada);45;2;12,00;Tensão e folga dentro do padrão
+Mancais e guias lineares;Lubrificação de mancais e guias lineares do pórtico;Preventiva;Manutenção;Semanal (parada);30;1;4,00;"Graxa especificada; sem ruído"
+Pneumática;"Inspeção de cilindros, válvulas e mangueiras; caça a vazamentos de ar";Preventiva;Manutenção;Mensal;60;1;2,00;Sem vazamento audível
+Painel elétrico;Limpeza, reaperto de bornes e inspeção visual;Preventiva;Manutenção;Mensal;45;1;1,50;"Bornes firmes; sem aquecimento"
+Painel e motores;Termografia do painel e dos motores;Preditiva;Terceiro;Trimestral;60;1;0,67;ΔT < 10 °C entre fases
+Motorredutores;Análise de vibração (rota) e de óleo dos redutores;Preditiva;Terceiro;Trimestral;90;1;1,00;Vibração e óleo dentro dos alarmes
+Correias e rolamentos;Troca programada de correias dentadas e rolamentos críticos;Preventiva;Manutenção;Semestral;240;2;2,67;Troca por tempo (desgaste conhecido)
+Cabeçote completo;Revisão geral do cabeçote (vedações, cilindros, tulipas);Preventiva;Manutenção;Anual;480;2;2,67;Recondicionar ou trocar

@@ -1,0 +1,164 @@
+﻿indicador;valor;unidade;periodo;escopo;fonte;pagina;observacao
+Falhas micro+macro;5961;falhas/mês;set/2024;Linha 101 - PL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;5741;falhas/mês;set/2024;Linha 101 - PL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;220;falhas/mês;set/2024;Linha 101 - PL1;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;5759;falhas/mês;set/2024;Linha 101 - ECX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;5581;falhas/mês;set/2024;Linha 101 - ECX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;178;falhas/mês;set/2024;Linha 101 - ECX;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;4527;falhas/mês;set/2024;Linha 101 - DCX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;4400;falhas/mês;set/2024;Linha 101 - DCX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;127;falhas/mês;set/2024;Linha 101 - DCX;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;2776;falhas/mês;set/2024;Linha 101 - DPL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;2607;falhas/mês;set/2024;Linha 101 - DPL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;169;falhas/mês;set/2024;Linha 101 - DPL1;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;2066;falhas/mês;set/2024;Linha 101 - ECH;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;1967;falhas/mês;set/2024;Linha 101 - ECH;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;99;falhas/mês;set/2024;Linha 101 - ECH;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;1345;falhas/mês;set/2024;Linha 101 - UIP;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;1333;falhas/mês;set/2024;Linha 101 - UIP;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;12;falhas/mês;set/2024;Linha 101 - UIP;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;1355;falhas/mês;set/2024;Linha 101 - LGF;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;1267;falhas/mês;set/2024;Linha 101 - LGF;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;88;falhas/mês;set/2024;Linha 101 - LGF;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;1256;falhas/mês;set/2024;Linha 101 - ROT1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;1124;falhas/mês;set/2024;Linha 101 - ROT1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;132;falhas/mês;set/2024;Linha 101 - ROT1;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;1130;falhas/mês;set/2024;Linha 101 - ROT2;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro;1018;falhas/mês;set/2024;Linha 101 - ROT2;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas macro;112;falhas/mês;set/2024;Linha 101 - ROT2;Medeiros 2025;51;cálculo nosso (total - micro) | Fig. 9
+Falhas micro+macro;552;falhas/mês;set/2024;Linha 101 - LGF2UIP;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro+macro;110;falhas/mês;set/2024;Linha 101 - UIP2ECH;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro+macro;62;falhas/mês;set/2024;Linha 101 - ECH2PZ;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro+macro;9;falhas/mês;set/2024;Linha 101 - PZ;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro+macro;60;falhas/mês;set/2024;Linha 101 - PL2;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 9
+Falhas micro+macro - soma da linha;26968;falhas/mês;set/2024;Linha 101 - todas;Medeiros 2025;51;cálculo nosso (soma da Fig. 9) | texto p.68 diz 'cerca de 26 mil'
+Falhas micro+macro - posto ECX+DCX;10286;falhas/mês;set/2024;Linha 101 - ECX+DCX;Medeiros 2025;51;cálculo nosso | texto p.51 diz 'cerca de dez mil falhas para o mesmo posto'
+Falhas micro+macro;5734;falhas/mês;out/2024;Linha 101 - PL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;5565;falhas/mês;out/2024;Linha 101 - PL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;169;falhas/mês;out/2024;Linha 101 - PL1;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;5044;falhas/mês;out/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;4841;falhas/mês;out/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;203;falhas/mês;out/2024;Linha 101 - ECX;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;4492;falhas/mês;out/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;4322;falhas/mês;out/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;170;falhas/mês;out/2024;Linha 101 - DCX;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;2792;falhas/mês;out/2024;Linha 101 - DPL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;2651;falhas/mês;out/2024;Linha 101 - DPL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;141;falhas/mês;out/2024;Linha 101 - DPL1;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;2361;falhas/mês;out/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;2246;falhas/mês;out/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;115;falhas/mês;out/2024;Linha 101 - ECH;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;1394;falhas/mês;out/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;1323;falhas/mês;out/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;71;falhas/mês;out/2024;Linha 101 - LGF;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;1227;falhas/mês;out/2024;Linha 101 - ROT1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;1101;falhas/mês;out/2024;Linha 101 - ROT1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;126;falhas/mês;out/2024;Linha 101 - ROT1;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;1094;falhas/mês;out/2024;Linha 101 - UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;1078;falhas/mês;out/2024;Linha 101 - UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;16;falhas/mês;out/2024;Linha 101 - UIP;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;1115;falhas/mês;out/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro;995;falhas/mês;out/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas macro;120;falhas/mês;out/2024;Linha 101 - ROT2;Medeiros 2025;52;cálculo nosso (total - micro) | Fig. 12
+Falhas micro+macro;464;falhas/mês;out/2024;Linha 101 - LGF2UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro+macro;165;falhas/mês;out/2024;Linha 101 - UIP2ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro+macro;62;falhas/mês;out/2024;Linha 101 - ECH2PZ;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro+macro;21;falhas/mês;out/2024;Linha 101 - PZ;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro+macro;65;falhas/mês;out/2024;Linha 101 - PL2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 12
+Falhas micro+macro - soma da linha;26030;falhas/mês;out/2024;Linha 101 - todas;Medeiros 2025;52;cálculo nosso (soma da Fig. 12) | texto p.68 diz 'cerca de 26 mil'
+Falhas micro+macro - posto ECX+DCX;9536;falhas/mês;out/2024;Linha 101 - ECX+DCX;Medeiros 2025;52;cálculo nosso | texto p.51 diz 'cerca de dez mil falhas para o mesmo posto'
+Disponibilidade de máquina (DM);99,7;%;set/2024;Linha 101 - PZ;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);92,41;%;set/2024;Linha 101 - UIP;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);80,91;%;set/2024;Linha 101 - LGF;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);79,53;%;set/2024;Linha 101 - ECH;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);75,95;%;set/2024;Linha 101 - ROT2;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);75,28;%;set/2024;Linha 101 - ROT1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);61,38;%;set/2024;Linha 101 - DPL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);55,06;%;set/2024;Linha 101 - DCX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);50,65;%;set/2024;Linha 101 - PL1;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);48,09;%;set/2024;Linha 101 - ECX;Medeiros 2025;51;lido de figura (rótulo de dado legível) | LMS | Fig. 10
+Disponibilidade de máquina (DM);99,61;%;out/2024;Linha 101 - PZ;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);91,68;%;out/2024;Linha 101 - UIP;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);82,69;%;out/2024;Linha 101 - LGF;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);74,45;%;out/2024;Linha 101 - ROT2;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);73,89;%;out/2024;Linha 101 - ECH;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);69,27;%;out/2024;Linha 101 - ROT1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);61,23;%;out/2024;Linha 101 - DPL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);53,59;%;out/2024;Linha 101 - PL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);49,55;%;out/2024;Linha 101 - DCX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Disponibilidade de máquina (DM);45,07;%;out/2024;Linha 101 - ECX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 13
+Status - falta;26;% do tempo;set/2024;Linha 101 - PL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;35;% do tempo;set/2024;Linha 101 - PL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;36;% do tempo;set/2024;Linha 101 - PL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;22;% do tempo;set/2024;Linha 101 - UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;53;% do tempo;set/2024;Linha 101 - UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;20;% do tempo;set/2024;Linha 101 - UIP;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;20;% do tempo;set/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;36;% do tempo;set/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;33;% do tempo;set/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;12;% do tempo;set/2024;Linha 101 - ECX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;18;% do tempo;set/2024;Linha 101 - PZ;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;31;% do tempo;set/2024;Linha 101 - PZ;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;51;% do tempo;set/2024;Linha 101 - PZ;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;16;% do tempo;set/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;12;% do tempo;set/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;53;% do tempo;set/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;19;% do tempo;set/2024;Linha 101 - LGF;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;12;% do tempo;set/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;13;% do tempo;set/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;52;% do tempo;set/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;22;% do tempo;set/2024;Linha 101 - ECH;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;10;% do tempo;set/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;27;% do tempo;set/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;33;% do tempo;set/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;29;% do tempo;set/2024;Linha 101 - DCX;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;8;% do tempo;set/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;19;% do tempo;set/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;60;% do tempo;set/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;12;% do tempo;set/2024;Linha 101 - ROT2;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;25;% do tempo;set/2024;Linha 101 - DPL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;40;% do tempo;set/2024;Linha 101 - DPL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;31;% do tempo;set/2024;Linha 101 - DPL1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falha;21;% do tempo;set/2024;Linha 101 - ROT1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - produzindo;64;% do tempo;set/2024;Linha 101 - ROT1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - acúmulo;11;% do tempo;set/2024;Linha 101 - ROT1;Medeiros 2025;52;lido de figura (rótulo de dado legível) | LMS | Fig. 11
+Status - falta;31;% do tempo;out/2024;Linha 101 - PL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;31;% do tempo;out/2024;Linha 101 - PL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;36;% do tempo;out/2024;Linha 101 - PL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;23;% do tempo;out/2024;Linha 101 - UIP;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;50;% do tempo;out/2024;Linha 101 - UIP;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;22;% do tempo;out/2024;Linha 101 - UIP;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;18;% do tempo;out/2024;Linha 101 - LGF;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;11;% do tempo;out/2024;Linha 101 - LGF;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;51;% do tempo;out/2024;Linha 101 - LGF;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;20;% do tempo;out/2024;Linha 101 - LGF;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;17;% do tempo;out/2024;Linha 101 - ECX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;38;% do tempo;out/2024;Linha 101 - ECX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;31;% do tempo;out/2024;Linha 101 - ECX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;14;% do tempo;out/2024;Linha 101 - ECX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;15;% do tempo;out/2024;Linha 101 - PZ;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;32;% do tempo;out/2024;Linha 101 - PZ;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;54;% do tempo;out/2024;Linha 101 - PZ;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;13;% do tempo;out/2024;Linha 101 - ECH;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;17;% do tempo;out/2024;Linha 101 - ECH;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;49;% do tempo;out/2024;Linha 101 - ECH;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;20;% do tempo;out/2024;Linha 101 - ECH;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;8;% do tempo;out/2024;Linha 101 - DCX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;31;% do tempo;out/2024;Linha 101 - DCX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;30;% do tempo;out/2024;Linha 101 - DCX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;31;% do tempo;out/2024;Linha 101 - DCX;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falta;8;% do tempo;out/2024;Linha 101 - ROT2;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;20;% do tempo;out/2024;Linha 101 - ROT2;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;58;% do tempo;out/2024;Linha 101 - ROT2;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;15;% do tempo;out/2024;Linha 101 - ROT2;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;24;% do tempo;out/2024;Linha 101 - DPL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;38;% do tempo;out/2024;Linha 101 - DPL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;34;% do tempo;out/2024;Linha 101 - DPL1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - falha;26;% do tempo;out/2024;Linha 101 - ROT1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - produzindo;58;% do tempo;out/2024;Linha 101 - ROT1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Status - acúmulo;13;% do tempo;out/2024;Linha 101 - ROT1;Medeiros 2025;53;lido de figura (rótulo de dado legível) | LMS | Fig. 14
+Falhas micro+macro;4627;falhas/mês;set/2024;Linha 101 - DCX;Medeiros 2025;68;valor do texto | diverge da Fig. 9 (4.527)
+Falhas micro+macro;2660;falhas/mês;mar/2025;Linha 101 - DCX;Medeiros 2025;68;valor do texto | após 1 ciclo PDCA de manutenção autônoma
+Redução falhas DCX set/24 -> mar/25;42,5;%;set/2024-mar/2025;Linha 101 - DCX;Medeiros 2025;68;cálculo nosso com 4.627 | com 4.527 (Fig. 9) = 41,2% | texto diz 'mais de 40%'
+Falhas micro+macro - linha (antes);26000;falhas/mês;2024 (inicial);Linha 101 - todas;Medeiros 2025;68;valor aproximado do texto ('cerca de 26 mil')
+Falhas micro+macro - linha (depois);23000;falhas/mês;2025 (após PDCA);Linha 101 - todas;Medeiros 2025;68;valor aproximado do texto ('faixa das 23 mil') | redução > 10%

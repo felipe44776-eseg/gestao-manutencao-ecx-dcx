@@ -1,0 +1,74 @@
+﻿indicador;valor;unidade;periodo;escopo;fonte;pagina;observacao
+OAE - Eficiência Global líquida;39,06;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | meta do trabalho +5 p.p. | resultado +6,8 p.p. (relativo +17,4%)
+OAE - Eficiência Global líquida;45,86;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | meta do trabalho +5 p.p. | resultado +6,8 p.p. (relativo +17,4%)
+GLY - líquido;42,53;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | sigla não definida na fonte
+GLY - líquido;46,34;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | sigla não definida na fonte
+LEF - líquido;52,58;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | sigla não definida na fonte
+LEF - líquido;56,26;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | sigla não definida na fonte
+Disponibilidade (DISP);86,58;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15
+Disponibilidade (DISP);87,67;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21
+Indisponibilidade externa (IE);6,58;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15
+Indisponibilidade externa (IE);6,05;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21
+PB - volume bruto;66317,49;unidade não informada;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | provável hL - não confirmado
+PB - volume bruto;68100,11;unidade não informada;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | provável hL - não confirmado
+PL - volume líquido;65019,22;unidade não informada;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | provável hL - não confirmado
+PL - volume líquido;67386,88;unidade não informada;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | provável hL - não confirmado
+DBL;1,82;%;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | sigla não definida na fonte
+DBL;0,95;%;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | sigla não definida na fonte
+MTBF;1,46;h;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | +11,6%
+MTBF;1,63;h;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | +11,6%
+MTTR;23,79;min;inicial (após diagnóstico set-out/2024);Linha 101 - linha inteira;Medeiros 2025;54;lido de figura (painel LMS legível) | Fig. 15 | piorou +10,8% | autor atribui a análise mais cuidadosa antes de intervir
+MTTR;26,36;min;final (após implantação jan-abr/2025);Linha 101 - linha inteira;Medeiros 2025;69;lido de figura (painel LMS legível) | Fig. 21 | piorou +10,8% | autor atribui a análise mais cuidadosa antes de intervir
+Execução de atividades CIL (Smartcheck);88,37;%;inicial 2024;Linha 101;Medeiros 2025;68;lido de figura | Fig. 20 | meta da companhia 90%
+Execução de atividades CIL (Smartcheck);93,24;%;jan/2025;Linha 101;Medeiros 2025;68;lido de figura | Fig. 20 | meta da companhia 90%
+Execução de atividades CIL (Smartcheck);95,62;%;fev/2025;Linha 101;Medeiros 2025;68;lido de figura | Fig. 20 | meta da companhia 90%
+Execução de atividades CIL (Smartcheck);92,36;%;mar/2025;Linha 101;Medeiros 2025;68;lido de figura | Fig. 20 | meta da companhia 90%
+Execução de atividades CIL (Smartcheck);98,65;%;abr/2025;Linha 101;Medeiros 2025;68;lido de figura | Fig. 20 | meta da companhia 90%
+Meta de execução CIL;90;%;2025;Linha 101;Medeiros 2025;67-68;meta da companhia
+Smartcheck - executadas;76,69;%;22/04/2025;Packaging - linha 101;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas com atraso;20,26;%;22/04/2025;Packaging - linha 101;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - não executadas;3,05;%;22/04/2025;Packaging - linha 101;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas;87,98;%;22/04/2025;Packaging - linha 502;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas com atraso;8,56;%;22/04/2025;Packaging - linha 502;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - não executadas;3,45;%;22/04/2025;Packaging - linha 502;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas;72,59;%;22/04/2025;Packaging - linha 511;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas com atraso;19,41;%;22/04/2025;Packaging - linha 511;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - não executadas;8;%;22/04/2025;Packaging - linha 511;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas;70,71;%;22/04/2025;Packaging - linha 512;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas com atraso;17,86;%;22/04/2025;Packaging - linha 512;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - não executadas;11,43;%;22/04/2025;Packaging - linha 512;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas;81,22;%;22/04/2025;Packaging - linha 541;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - executadas com atraso;9,95;%;22/04/2025;Packaging - linha 541;Medeiros 2025;65;lido de figura | Fig. 19
+Smartcheck - não executadas;5,6;%;22/04/2025;Packaging - linha 541;Medeiros 2025;65;lido de figura | Fig. 19
+MPA - % execução das ordens planejadas;67,7;%;jan/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;60,5;%;fev/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;48,2;%;mar/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;89,7;%;abr/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;75,8;%;mai/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;97,8;%;jun/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;98,4;%;jul/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês')
+MPA - % execução das ordens planejadas;56,5;%;ago/2022;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;32 (PDF 43);lido de figura | Fig. 7.1 (título 'MPA SAZ | Mês') | provável mês parcial (legenda cobre jan-jul)
+MPA - % execução das ordens planejadas;75,1;%;jan/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;86,9;%;fev/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;77,6;%;mar/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;91,6;%;abr/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;92,8;%;mai/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;95;%;jun/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;90,9;%;jul/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA - % execução das ordens planejadas;70,3;%;ago/2022;Cervejaria (todas as linhas e áreas);Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+MPA acumulado;70,27;%;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1 | 2.690/3.828
+TM - % troca mandatória executada;50;%;jan/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;82;%;fev/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;88;%;mar/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;82;%;abr/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;86;%;mai/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;93;%;jun/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;86;%;jul/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM - % troca mandatória executada;78;%;ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+TM acumulado;80,1;%;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2 | 2.071/2.584
+Capacidade de projeto;3000;hL/turno de 8 h;projeto;L501;Gois e Ribeiro 2022;19 (PDF 30);= 300.000 L = 300.000 garrafas de 1 L por turno
+Capacidade de projeto (derivada);37500;garrafas/h;projeto;L501;Gois e Ribeiro 2022;19 (PDF 30);cálculo nosso (300.000/8)
+Reaproveitamento de garrafas retornáveis;90;% (mais de);2022;L501;Gois e Ribeiro 2022;18 (PDF 29);texto: 'mais de 90% das garrafas em circulação'
+Regime de operação;24;h/dia;2022;L501;Gois e Ribeiro 2022;28 (PDF 39);3 turnos
+Regime de operação;168;h/semana;2024-2025;Linha 101;Medeiros 2025;46;24 h x 7 dias | para só no PCM semanal
+MTBF / MTTR / disponibilidade / OEE;n/d;-;2018-2022;L501;Gois e Ribeiro 2022;12-13 (PDF 23-24);indicadores definidos e acompanhados pela Ambev mas sem valores na fonte

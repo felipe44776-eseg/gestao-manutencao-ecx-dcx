@@ -1,0 +1,16 @@
+﻿id;atividade;área;início;fim;duração (min);equipe;folga até 06:00 (min);origem
+A0;Preparação: OS emitidas, kits separados, bloqueio de energia (LOTO);Geral;22:30;23:00;30;PCM + supervisor;420;proposta
+A1;Limpeza da área DPL;DPL;23:00;00:30;90;operadores;330;Medeiros p. 63
+A2;Limpeza da área DCX;DCX;23:30;02:30;180;operadores;210;Medeiros p. 63
+A3;Preventiva DCX: cabeçote, placas-guia, correias, lubrificação;DCX;23:30;02:00;150;2 técnicos;240;proposta
+A4;Envio e limpeza dos tanques 1–4 da LGF;LGF;00:45;04:45;240;operadores;75;Medeiros p. 63
+A5;Limpeza das laterais da LGF;LGF;00:45;03:15;150;operadores;165;Medeiros p. 63
+A6;Garrafas falsas na ECH + graxa centralizada;ECH;01:45;04:15;150;operadores;105;Medeiros p. 63
+A7;Limpeza do transportador ECH–PZ;ECH;01:45;03:15;90;operadores;165;Medeiros p. 63
+A8;Régua do rolo de cola das rotuladoras;ROT;03:00;03:45;45;operadores;135;Medeiros p. 63
+A9;Retirada de caixas no virador e magazine;ECX;03:30;05:00;90;parceiro (terceiro);60;Medeiros p. 63
+A10;Preventiva ECX: cabeçote, placas-guia, correias, lubrificação;ECX;03:30;05:30;120;2 técnicos;30;proposta
+A11;Limpeza da área ECX (em paralelo com A10, por setores);ECX;03:30;06:00;150;operadores;0;Medeiros p. 63 (180 min, reduzido por paralelismo)
+A12;Testes de partida ECX/DCX: sensores, intertravamentos, ciclo em vazio;ECX;05:30;05:50;20;técnico + operador;10;proposta
+A13;Fundo de linha e 5S;Geral;04:00;06:00;120;operadores;0;Medeiros p. 63
+A14;Abertura de notas e baixa das atividades no SAP;Geral;05:50;06:00;10;PCM;0;Medeiros p. 63 (proposta: no fim de cada bloco)

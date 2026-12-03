@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programa de Confiabilidade da ECX/DCX — Gestão da Manutenção</title>
+<meta name="description" content="Trabalho acadêmico de Gestão da Manutenção: estudo de caso documental em uma linha de envase de cerveja retornável, com apresentação interativa, relatório e dados.">
+<style>
+:root{--marinho:#08223D;--turq:#00A1B8;--ambar:#F1B634;--cinza:#5b6472;--claro:#f4f6f8;--linha:#e3e7eb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1d2733;line-height:1.55;background:#fff}
+a{color:#00788a}
+header{background:var(--marinho);color:#fff;padding:56px 24px 48px}
+.wrap{max-width:1080px;margin:0 auto}
+.kicker{color:var(--turq);font-weight:bold;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:40px;line-height:1.15;margin:10px 0 8px}
+h1 em{font-style:normal;color:var(--ambar)}
+header p.sub{font-size:18px;color:#c9d3dd;margin:0 0 26px;max-width:760px}
+.btn{display:inline-block;background:var(--turq);color:#fff;text-decoration:none;font-weight:bold;padding:12px 18px;border-radius:10px;margin:0 10px 10px 0}
+.btn.sec{background:transparent;border:1.5px solid #6f8396;color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.status{display:inline-block;margin-top:14px;font-size:13px;color:#c9d3dd}
+section{padding:44px 24px;border-bottom:1px solid var(--linha)}
+section:nth-of-type(even){background:var(--claro)}
+h2{font-size:26px;color:var(--marinho);margin:0 0 6px}
+h2+p.lead{color:var(--cinza);margin:0 0 22px}
+.aviso{background:#fff8e6;border-left:5px solid var(--ambar);padding:14px 18px;border-radius:8px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:18px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px}
+.card b{display:block;font-size:26px;color:var(--marinho)}
+.card span{font-size:14px;color:var(--cinza)}
+.fase{display:grid;grid-template-columns:52px 1fr;gap:16px;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.fase .num{width:44px;height:44px;border-radius:50%;background:var(--marinho);color:#fff;font-weight:bold;font-size:20px;display:flex;align-items:center;justify-content:center}
+.fase h3{margin:4px 0 6px;color:var(--marinho)}
+.fase ul{margin:6px 0 8px;padding-left:20px}
+.fase .obj,.fase .saida{margin:4px 0;font-size:15px}
+.fase .saida{color:#00788a}
+table{border-collapse:collapse;width:100%;background:#fff}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linha);vertical-align:top;font-size:15px}
+th{background:var(--marinho);color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:12px}
+.mini img{width:100%;border:1px solid var(--linha);border-radius:8px;background:#fff}
+code{background:#eef1f4;padding:2px 6px;border-radius:5px;font-size:14px}
+pre{background:#0e2238;color:#e6edf3;padding:14px;border-radius:10px;overflow:auto;font-size:14px}
+footer{padding:28px 24px;color:var(--cinza);font-size:14px}
+@media(max-width:640px){h1{font-size:30px}.fase{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">Gestão da Manutenção · trabalho final T1–T4 · 2026</div>
+  <h1>Programa de Confiabilidade da <em>Encaixotadora / Desencaixotadora</em></h1>
+  <p class="sub">Estudo de caso documental em uma linha de envase de cerveja em garrafa retornável (Uberlândia-MG): diagnóstico, plano padronizado, orçamento, terceirização, controle, parada semanal e treinamento.</p>
+  <a class="btn" href="apresentacao/index.html">▶ Apresentação final (interativa)</a><a class="btn sec" href="apresentacao/apresentacao.pdf">PDF da apresentação</a>
+  <a class="btn sec" href="relatorio/relatorio_gestao_manutencao.pdf">Relatório completo (PDF, 96 p.)</a>
+  <div class="status">Apresentado em 03/12/2026 · Prof. Leonardo Macarrão Junior · Grupo: [integrantes]</div>
+</div></header>
+
+<section><div class="wrap">
+  <div class="aviso"><strong>Aviso.</strong> Trabalho acadêmico de disciplina, feito como <strong>estudo de caso documental</strong>: não houve visita à empresa nem acesso a dados internos. Todos os dados vêm de fontes públicas citadas com página; estimativas são <strong>premissas declaradas</strong> (P01–P18). Sem vínculo com a Ambev; esta não é uma página oficial da ESEG.</div>
+  <h2 style="margin-top:28px">O caso em 30 segundos</h2>
+  <p>A linha de garrafas retornáveis tem dez máquinas em série. A encaixotadora (ECX) e a desencaixotadora (DCX), que formam o mesmo posto, concentram 38% das falhas da linha e têm a pior disponibilidade. Pelos critérios de prioridade de linhas e de importância de equipamentos vistos na disciplina, a linha é prioridade A e a ECX é grau I. A proposta restaura a condição básica do posto antes de delegar tarefas ao operador e padroniza 15 tarefas com dono, frequência e critério. Também reorganiza a parada semanal pelo caminho crítico, cria um painel de 11 indicadores com metas e comparadores e prevê 26 horas de treinamento por operador. O custo extra do primeiro ano se paga com um ganho de 0,16 a 0,41 ponto percentual de eficiência da linha.</p>
+  <div class="cards"><div class="card"><b>92 pts</b><span>linha classe A na Tab. 7.1 (prioridade das linhas)</span></div><div class="card"><b>100 pts</b><span>ECX grau I na Tab. 7.2 (importância do equipamento)</span></div><div class="card"><b>38%</b><span>das falhas da linha vêm da ECX e da DCX (set/24)</span></div><div class="card"><b>48,1% → 45,1%</b><span>disponibilidade da encaixotadora (set → out/24), a pior da linha</span></div><div class="card"><b>15 tarefas</b><span>no plano padronizado (autônoma, detectiva, preventiva, preditiva)</span></div><div class="card"><b>+13,9%</b><span>no orçamento do ano 1; +1,1% em regime</span></div><div class="card"><b>+0,16 p.p.</b><span>de eficiência da linha pagam o ano 1 (meta: +3 p.p.)</span></div><div class="card"><b>+16,4%</b><span>custo da hora terceirizada sobre a própria → terceirização seletiva</span></div></div>
+</div></section>
+
+<section id="fases"><div class="wrap">
+  <h2>Fases do trabalho</h2>
+  <p class="lead">Como o trabalho foi construído, da leitura do material da disciplina à verificação final.</p>
+  
+<article class="fase">
+  <div class="num">1</div>
+  <div>
+    <h3>Extração determinística do material da disciplina</h3>
+    <p class="obj"><strong>Objetivo:</strong> Ler, de forma reprodutível, o roteiro do trabalho e as 14 aulas, sem depender de abrir os PDFs a cada consulta.</p>
+    <ul><li>Texto nativo por página (PyMuPDF) e OCR em português (Windows OCR) só onde a página ou a imagem não tinha texto: 15 PDFs, 299 páginas, 137 delas por OCR e 20 com OCR das imagens.</li><li>Imagem de cada página a 200 dpi para conferência visual.</li><li>Manifesto com hash SHA-256 de entradas e saídas; uma segunda execução gerou arquivos idênticos.</li><li>Um motor de OCR alternativo foi testado e descartado: perdia acentos e espaços em português.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Material da disciplina em texto, com página e método de extração registrados.</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">2</div>
+  <div>
+    <h3>Curadoria das aulas e matriz de dimensões</h3>
+    <p class="obj"><strong>Objetivo:</strong> Garantir que o trabalho cubra o que foi dado no curso e que a verificação final use a extração consolidada, não os PDFs.</p>
+    <ul><li>Uma nota curada por aula: resumo, tópicos por slide, quadros transcritos, frases do professor, aplicação ao caso.</li><li>Toda página que veio de OCR foi conferida contra a imagem.</li><li>Matriz com 27 dimensões (D01–D27): aula e slide de origem, etapa do roteiro, seção do relatório e status (aplicada, citada ou fora do escopo).</li></ul>
+    <p class="saida"><strong>Saída:</strong> Matriz de dimensões, que vira o Apêndice D do relatório.</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">3</div>
+  <div>
+    <h3>Escolha do caso real e dossiê de fontes</h3>
+    <p class="obj"><strong>Objetivo:</strong> Sem visita à empresa, encontrar um caso brasileiro documentado, com dados de manutenção e, de preferência, vídeos do tipo de máquina.</p>
+    <ul><li>Três candidatos avaliados: linha de envase de cerveja retornável, moenda de cana e injetora rotativa.</li><li>Escolhida a linha de envase de garrafa retornável da Ambev em Uberlândia-MG, com foco na encaixotadora/desencaixotadora (ECX/DCX), documentada em dois TCCs da UFU (Gois e Ribeiro, 2022; Medeiros, 2025).</li><li>Dados extraídos para planilhas com fonte e página; valores lidos de gráfico marcados como tal.</li><li>Comparadores externos para cada cálculo: ABRAMAN (2011, 2013, 2017), relatórios da Ambev (20-F, ESG), Novo CAGED, SINAPI-MG, fator K do TCU, Santos (2008), Cintra (2023), ABTD.</li><li>Vídeos públicos de treinamento técnico de ECX/DCX localizados para cada tipo de manutenção (exibidos pelo YouTube na apresentação).</li></ul>
+    <p class="saida"><strong>Saída:</strong> Dossiê do caso e planilhas de dados (pasta dados/caso).</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">4</div>
+  <div>
+    <h3>Especificação do trabalho (SDD)</h3>
+    <p class="obj"><strong>Objetivo:</strong> Definir antes de escrever: requisitos de cada etapa, estrutura, premissas e critérios de aceite.</p>
+    <ul><li>Requisitos R1.1–R4.3 derivados do roteiro, com critério de aceite.</li><li>Estrutura do relatório nos 5 capítulos do modelo ESEG e roteiro de 16 slides para 15 minutos.</li><li>18 premissas declaradas (P01–P18), cada uma com valor, fonte e justificativa.</li><li>Validação com o grupo: 15 minutos, apresentação interativa e comparadores em todos os cálculos.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Especificação, estrutura e premissas.</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">5</div>
+  <div>
+    <h3>Cálculos com comparadores</h3>
+    <p class="obj"><strong>Objetivo:</strong> Uma única fonte de números para relatório, slides e site.</p>
+    <ul><li>Script único (calc.py) gera numeros.json, 7 tabelas e 9 gráficos.</li><li>Economia da hora parada (R$ 74.888/h pela margem teórica) com sensibilidade a 10%, 25% e 100%.</li><li>Criticidade pelas Tabelas 7.1 e 7.2 do professor; matriz GUT dos pontos de melhoria; Pareto de falhas.</li><li>Plano padronizado com homem-hora por responsável; dimensionamento de pessoal; orçamento atual × proposto; terceirização (hora própria × fator K).</li><li>Programação da parada semanal (23:00–06:00) com caminho crítico; painel de 11 indicadores com meta e comparador; matriz de treinamento.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Pasta dados/ (números, tabelas, gráficos) e reproducao/ (script).</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">6</div>
+  <div>
+    <h3>Apresentação final interativa</h3>
+    <p class="obj"><strong>Objetivo:</strong> Mostrar onde, na linha e na máquina, acontece cada tipo de manutenção, em 15 minutos.</p>
+    <ul><li>Deck HTML de 16 slides + 3 aprofundamentos, com navegação por teclado e clique.</li><li>Mapa da linha colorido pela disponibilidade real de cada máquina; clique na ECX/DCX leva ao esquema da máquina.</li><li>Esquema da ECX/DCX com 5 pontos clicáveis (autônoma, preventiva, detectiva, corretiva, preditiva), cada um com o trecho do vídeo de treinamento.</li><li>Notas do apresentador com o tempo de cada slide.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Apresentação (abaixo) e PDF.</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">7</div>
+  <div>
+    <h3>Relatório nas normas ESEG</h3>
+    <p class="obj"><strong>Objetivo:</strong> Entregar o trabalho completo T1–T4 em PDF, com capa, sumário e referências NBR 6023.</p>
+    <ul><li>Redação por blocos sobre a especificação, sempre com fonte e página para afirmações sobre o caso.</li><li>Montagem automática: A4, Arial 12, espaçamento 1,5, margens 3/2 cm, títulos numerados, listas de figuras, quadros e tabelas, siglas, sumário e paginação visível a partir da Introdução.</li><li>Resultado: 96 páginas, 15 tabelas, 16 quadros, 9 figuras, 31 referências e 4 apêndices.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Relatório em PDF.</p>
+  </div>
+</article>
+<article class="fase">
+  <div class="num">8</div>
+  <div>
+    <h3>Verificação</h3>
+    <p class="obj"><strong>Objetivo:</strong> Conferir o trabalho contra o roteiro, as dimensões da disciplina e as próprias fontes.</p>
+    <ul><li>Citação ↔ referência: toda obra citada está nas referências e toda referência é citada.</li><li>As 18 premissas aparecem no texto; números iguais no relatório e nos slides (mesma fonte).</li><li>Todas as 14 aulas citadas; matriz de dimensões com status final.</li><li>Correções feitas nesta fase: corte da Rotuladora 2 às 03:00 (reconferido na figura da fonte); atribuição da meta de OEE de 85% a Hansen (2006 apud Nascimento, 2019); abordagem metodológica dedutiva.</li></ul>
+    <p class="saida"><strong>Saída:</strong> Trabalho conferido e pronto para a apresentação.</p>
+  </div>
+</article>
+</div></section>
+
+<section id="roteiro"><div class="wrap">
+  <h2>Onde cada etapa do roteiro está respondida</h2>
+  <p class="lead">Correspondência entre as etapas pedidas pelo professor, os slides e as seções do relatório.</p>
+  <table><tr><th>Etapa</th><th>Conteúdo exigido</th><th>Apresentação</th><th>Relatório</th></tr><tr><td><b>T1</b></td><td>Ramo, tipos de manutenção, satisfação, pontos de melhoria, processo escolhido e mapeamento</td><td>slides 3–6</td><td>seção 4.1</td></tr><tr><td><b>T2</b></td><td>Gestão da manutenção, sistema atual, preventiva atual e proposta, plano padronizado e qualidade</td><td>slides 7–8</td><td>seção 4.2</td></tr><tr><td><b>T3</b></td><td>TPM e Lean, pessoal atual × proposto, orçamento atual × proposto, terceirização</td><td>slides 9–11</td><td>seção 4.3</td></tr><tr><td><b>T4</b></td><td>Sistema de controle, planejamento de paradas, treinamento dos operadores</td><td>slides 12–14</td><td>seção 4.4</td></tr></table>
+</div></section>
+
+<section id="dados"><div class="wrap">
+  <h2>Dados e reprodutibilidade</h2>
+  <p class="lead">Os números do relatório, dos slides e desta página saem do mesmo script.</p>
+  <div class="cols">
+    <div><h3>Resultados</h3><ul><li><a href="dados/numeros.json">numeros.json</a> (todos os resultados, com fonte e página)</li><li><a href="reproducao/spec/PREMISSAS.md">Premissas P01–P18</a></li><li><a href="dados/tabelas/criticidade_tab72.csv">criticidade_tab72.csv</a></li><li><a href="dados/tabelas/gut_pontos_melhoria.csv">gut_pontos_melhoria.csv</a></li><li><a href="dados/tabelas/indicadores_controle.csv">indicadores_controle.csv</a></li><li><a href="dados/tabelas/orcamento_atual_proposto.csv">orcamento_atual_proposto.csv</a></li><li><a href="dados/tabelas/parada_semanal_gantt.csv">parada_semanal_gantt.csv</a></li><li><a href="dados/tabelas/plano_padronizado_ecx_dcx.csv">plano_padronizado_ecx_dcx.csv</a></li><li><a href="dados/tabelas/treinamento_operadores.csv">treinamento_operadores.csv</a></li></ul></div>
+    <div><h3>Dados do caso (fonte e página por linha)</h3><ul><li><a href="dados/caso/benchmarks.csv">benchmarks.csv</a></li><li><a href="dados/caso/benchmarks_calculos.csv">benchmarks_calculos.csv</a></li><li><a href="dados/caso/falhas_por_maquina.csv">falhas_por_maquina.csv</a></li><li><a href="dados/caso/indicadores_linha.csv">indicadores_linha.csv</a></li><li><a href="dados/caso/orcamento.csv">orcamento.csv</a></li><li><a href="dados/caso/os_corretivas_ano.csv">os_corretivas_ano.csv</a></li><li><a href="dados/caso/pessoal_referencia.csv">pessoal_referencia.csv</a></li><li><a href="dados/caso/planos_preventivos.csv">planos_preventivos.csv</a></li></ul>
+      <h3>Reproduzir os cálculos</h3>
+      <pre>pip install matplotlib
+python -X utf8 reproducao/ferramentas/calc.py</pre>
+      <p style="font-size:14px;color:var(--cinza)">Gera <code>reproducao/analise/</code> (JSON, tabelas e gráficos) e reescreve as premissas.</p></div>
+  </div>
+  <h3>Gráficos</h3><div class="minis"><a class="mini" href="dados/graficos/01_disponibilidade_por_maquina.png"><img src="dados/graficos/01_disponibilidade_por_maquina.png" alt="01_disponibilidade_por_maquina.png" loading="lazy"></a><a class="mini" href="dados/graficos/02_pareto_falhas.png"><img src="dados/graficos/02_pareto_falhas.png" alt="02_pareto_falhas.png" loading="lazy"></a><a class="mini" href="dados/graficos/03_os_corretivas.png"><img src="dados/graficos/03_os_corretivas.png" alt="03_os_corretivas.png" loading="lazy"></a><a class="mini" href="dados/graficos/04_orcamento_l501.png"><img src="dados/graficos/04_orcamento_l501.png" alt="04_orcamento_l501.png" loading="lazy"></a><a class="mini" href="dados/graficos/05_parada_semanal_gantt.png"><img src="dados/graficos/05_parada_semanal_gantt.png" alt="05_parada_semanal_gantt.png" loading="lazy"></a><a class="mini" href="dados/graficos/06_orcamento_atual_proposto.png"><img src="dados/graficos/06_orcamento_atual_proposto.png" alt="06_orcamento_atual_proposto.png" loading="lazy"></a><a class="mini" href="dados/graficos/07_custo_faturamento.png"><img src="dados/graficos/07_custo_faturamento.png" alt="07_custo_faturamento.png" loading="lazy"></a><a class="mini" href="dados/graficos/08_terceirizacao_custo_hora.png"><img src="dados/graficos/08_terceirizacao_custo_hora.png" alt="08_terceirizacao_custo_hora.png" loading="lazy"></a><a class="mini" href="dados/graficos/09_comparadores_desempenho.png"><img src="dados/graficos/09_comparadores_desempenho.png" alt="09_comparadores_desempenho.png" loading="lazy"></a></div>
+</div></section>
+
+<section id="limites"><div class="wrap">
+  <h2>O que não está publicado, e por quê</h2>
+  <ul>
+    <li><strong>PDFs e textos das fontes</strong> (TCCs, relatórios, normas): são de terceiros; estão citados nas referências do relatório, com link.</li>
+    <li><strong>Slides e notas das aulas</strong>: material do professor, usado só como referência e citado como notas de aula.</li>
+    <li><strong>Vídeos</strong>: são de terceiros. A apresentação pública os exibe pelo player do YouTube, com crédito, sem cópia.</li>
+    <li><strong>Versão de sala</strong> da apresentação (PPTX com vídeos embutidos): de uso restrito à aula.</li>
+  </ul>
+  <h3>Principais fontes</h3>
+  <ul>
+    <li>GOIS, L. M.; RIBEIRO, P. H. R. <em>Análise da manutenção e gestão de uma linha em baixa performance para reverter o cenário</em>. TCC (Engenharia Mecânica) – UFU, 2022.</li>
+    <li>MEDEIROS, G. H. S. <em>Análise e melhoria da manutenção autônoma em uma linha de envase de bebidas</em>. TCC (Engenharia Elétrica) – UFU, 2025.</li>
+    <li>MACARRÃO JUNIOR, L. <em>Gestão da manutenção</em>: notas de aula. ESEG, 2026.</li>
+    <li>Lista completa (NBR 6023) nas referências do <a href="relatorio/relatorio_gestao_manutencao.pdf">relatório</a>.</li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">Gestão da Manutenção · Escola Superior de Engenharia e Gestão (ESEG) · 2026 · Grupo: [integrantes]. Conteúdo próprio do grupo; marcas e fontes citadas pertencem a seus titulares.</div></footer>
+</body>
+</html>

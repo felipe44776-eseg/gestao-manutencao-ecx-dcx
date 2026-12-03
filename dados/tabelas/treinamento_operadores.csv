@@ -1,0 +1,8 @@
+﻿módulo;conteúdo;horas;local;instrutor
+M1;Funcionamento da ECX/DCX e segurança (NR-12, bloqueio de energia);4;sala + máquina;Especialista da máquina
+M2;Padrões de limpeza, inspeção e lubrificação (CIL/LLR) da ECX/DCX;4;na máquina;Técnico dono do equipamento
+M3;Inspeção sensorial, etiquetas e abertura de notas no SAP;2;na máquina;Técnico dono do equipamento
+M4;Testes detectivos: sensores, caixa incompleta, intertravamentos;2;na máquina;Técnico dono do equipamento
+M5;Troca de tulipas e ajustes simples (pequenos reparos);4;na máquina;Técnico dono do equipamento
+M6;Solução de falhas recorrentes (micro paradas) e 5 porquês;2;sala;Engenharia de manutenção
+M7;Treinamento no trabalho (OJT) acompanhado pelo supervisor, com avaliação;8;na máquina;Supervisor de produção

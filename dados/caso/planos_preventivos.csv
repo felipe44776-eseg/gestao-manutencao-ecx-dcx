@@ -1,0 +1,45 @@
+﻿indicador;valor;unidade;periodo;escopo;fonte;pagina;observacao
+Planos de manutenção cadastrados (SAP);586;planos;2022;L501;Gois e Ribeiro 2022;22 (PDF 33);Tab. 5.1
+Planos com periodicidade < 12 meses;414;planos;2022;L501;Gois e Ribeiro 2022;22 (PDF 33);Tab. 5.1 | 70,6% do total
+Planos com periodicidade > 12 meses;172;planos;2022;L501;Gois e Ribeiro 2022;22 (PDF 33);Tab. 5.1 | 29,4% do total
+Ordens planejadas previstas;294;ordens;jan/2022;L501;Gois e Ribeiro 2022;26 (PDF 37);lido de figura | Fig. 6.1 | MPA inclui preventiva, corretiva, preditiva, calibração
+Ordens planejadas realizadas;199;ordens;jan/2022;L501;Gois e Ribeiro 2022;26 (PDF 37);lido de figura | Fig. 6.1
+Ordens planejadas pendentes;95;ordens;jan/2022;L501;Gois e Ribeiro 2022;26 (PDF 37);Fig. 6.1 e texto
+Aderência ao plano (MPA);67,69;%;jan/2022;L501;Gois e Ribeiro 2022;26 (PDF 37);MPA = execução de todas as ordens planejadas (não só preventiva)
+Ordens planejadas previstas;3828;ordens;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+Ordens planejadas realizadas;2690;ordens;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+Ordens planejadas pendentes (backlog);1138;ordens;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.1
+Ordens de troca mandatória (TM) - total;2584;ordens;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+Ordens de troca mandatória (TM) - realizadas;2071;ordens;jan-ago/2022;Cervejaria;Gois e Ribeiro 2022;11 (PDF 22);lido de figura | Fig. 3.2
+Exemplo de plano TM - ciclo;8000;h;2022;L501 - enchedora - bomba de envio (rolamentos e retentores);Gois e Ribeiro 2022;30-31 (PDF 41-42);lido de figura | Fig. 6.2/6.3 | plano UBRCM063-100 | ordem ZM03 Preventiva | CenTrab MEC1-GER | material KHS sem valorização no plano
+Ciclo de planejamento;P1A / P6M / P3M;-;2022;Cervejaria;Gois e Ribeiro 2022;25-26 (PDF 36-37);anual / semestral / trimestral (P3M refeito mensalmente)
+Procedimentos operacionais padronizados criados;60;procedimentos;2025;Linha 101 - linha inteira;Medeiros 2025;63-64;integrados ao Smartcheck
+Parada programada (PCM) - frequência;semanal;-;2024-2025;Linha 101;Medeiros 2025;46;única parada da linha (24x7)
+PCM - janela programada visível;7;h;22/04/2025 (terça);Linha 101 - turno A;Medeiros 2025;63;lido de figura | Tab. 3 | 23:00-06:00 | duração total do PCM não informada
+PCM - pessoas escaladas no turno A;13;pessoas;22/04/2025;Linha 101 - turno A;Medeiros 2025;63;lido de figura | Tab. 3 | 11 próprios + 2 'parceiros'
+PCM - Corte de produção DCX;23:30;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção LGF;00:45;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção ECH;01:45;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção ROT2;02:00;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção ROT1;03:00;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção ECX;03:30;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Corte de produção PL;04:00;hora;22/04/2025;Linha 101;Medeiros 2025;63;lido de figura | Tab. 3 | corte escalonado seguindo o fluxo
+PCM - Limpeza da área da DPL;90;min;22/04/2025;Linha 101 - DPL;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza da área do fundo de linha;120;min;22/04/2025;Linha 101 - fundo de linha;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza da área da DCX;180;min;22/04/2025;Linha 101 - DCX;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza da área da ECX;180;min;22/04/2025;Linha 101 - ECX;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza do TRP de entrada da PL;60;min;22/04/2025;Linha 101 - PL;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza TRP de paletes e magazine DPL-PL;60;min;22/04/2025;Linha 101 - DPL-PL;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza dos tanques 1 a 4 da LGF;240;min;22/04/2025;Linha 101 - LGF;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza das laterais da LGF;150;min;22/04/2025;Linha 101 - LGF;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Retirar caixas (virador e magazine de caixas) - parceiro;90;min;22/04/2025;Linha 101 - ECX/DCX;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Montagem de garrafas falsas;120;min;22/04/2025;Linha 101 - ECH;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpeza do TRP ECH-PZ;90;min;22/04/2025;Linha 101 - TRP ECH-PZ;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Verificar e completar graxa centralizada;30;min;22/04/2025;Linha 101 - ECH;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - 5S e organização da área;30;min;22/04/2025;Linha 101 - ECH;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Limpar e inspecionar régua do rolo de cola;45;min;22/04/2025;Linha 101 - ROT1/ROT2;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Lubrificação centralizada;30;min;22/04/2025;Linha 101 - ROT1/ROT2;Medeiros 2025;63;lido de figura | Tab. 3
+PCM - Abertura de notas SAP + baixa nas atividades;30;min;22/04/2025;Linha 101 - todas;Medeiros 2025;63;lido de figura | Tab. 3
+Preditiva terceirizada - técnicas;óleo (viscosidade/contaminação/ferrografia) + vibração + termografia;-;2024-2025;Linha 101 - motores e redutores;Medeiros 2025;49;executada por empresa terceirizada
+Preditiva online - sensores;temperatura e vibração;-;2022;L501 - equipamentos críticos;Gois e Ribeiro 2022;29 (PDF 40);instalados na reversão de 2022 | alarme por limite do fabricante
+Meta execução CIL;90;%;2025;Linha 101;Medeiros 2025;67-68;meta da companhia

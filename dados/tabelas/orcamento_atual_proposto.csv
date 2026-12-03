@@ -1,0 +1,17 @@
+﻿cenário;item;R$/ano
+Atual;Materiais e serviços (orçamento da linha);1278830
+Atual;Mão de obra própria;575389
+Ano 1 (implantação);Materiais e serviços (orçamento da linha);1278830
+Ano 1 (implantação);Mão de obra própria;575389
+Ano 1 (implantação);Restauração ECX/DCX (único);120000
+Ano 1 (implantação);Técnico PCM/confiabilidade;76718
+Ano 1 (implantação);Preditiva ampliada;45760
+Ano 1 (implantação);Treinamento operadores;15952
+Ano 2 (regime);Materiais e serviços (orçamento da linha);1160436
+Ano 2 (regime);Mão de obra própria;575389
+Ano 2 (regime);Técnico PCM/confiabilidade;76718
+Ano 2 (regime);Preditiva ampliada;45760
+Ano 2 (regime);Treinamento operadores;15952
+Atual;TOTAL;1854219
+Ano 1 (implantação);TOTAL;2112649
+Ano 2 (regime);TOTAL;1874255

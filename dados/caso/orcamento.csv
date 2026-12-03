@@ -1,0 +1,55 @@
+﻿indicador;valor;unidade;periodo;escopo;fonte;pagina;observacao
+Gasto planejado;126636;R$;jan/2022;Processo (subtotal Adegas+Brassagem+Filtração);Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;323594;R$;jan/2022;Processo (subtotal Adegas+Brassagem+Filtração);Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;29208;R$;jan/2022;Adegas;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;130302;R$;jan/2022;Adegas;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;41664;R$;jan/2022;Brassagem;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;112030;R$;jan/2022;Brassagem;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;55764;R$;jan/2022;Filtração;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;81262;R$;jan/2022;Filtração;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;92489;R$;jan/2022;Gerência Fabril;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;53555;R$;jan/2022;Gerência Fabril;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;29055;R$;jan/2022;Laboratório;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;10556;R$;jan/2022;Laboratório;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;3000;R$;jan/2022;Logística;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;296;R$;jan/2022;Logística;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;49802;R$;jan/2022;Manutenção;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;74663;R$;jan/2022;Manutenção;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;819407;R$;jan/2022;Packaging (subtotal);Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço) | real = 501+502+511+541 (exclui 512) | planejado inclui 512
+Gasto real;678512;R$;jan/2022;Packaging (subtotal);Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço) | real = 501+502+511+541 (exclui 512) | planejado inclui 512
+Gasto planejado;73485;R$;jan/2022;Packaging 501;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;99723;R$;jan/2022;Packaging 501;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;278711;R$;jan/2022;Packaging 502;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;200643;R$;jan/2022;Packaging 502;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;230468;R$;jan/2022;Packaging 511;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;224798;R$;jan/2022;Packaging 511;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;150540;R$;jan/2022;Packaging 541;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;153348;R$;jan/2022;Packaging 541;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;86203;R$;jan/2022;Packaging 512;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;18870;R$;jan/2022;Packaging 512;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;47840;R$;jan/2022;Secador de Bagaço;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;43368;R$;jan/2022;Secador de Bagaço;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;139852;R$;jan/2022;Utilidades;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto real;133487;R$;jan/2022;Utilidades;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço)
+Gasto planejado;1308081;R$;jan/2022;TOTAL;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço) | real informado = soma sem Secador de Bagaço (1.274.663) | soma completa = 1.318.031
+Gasto real;1274661;R$;jan/2022;TOTAL;Gois e Ribeiro 2022;27 (PDF 38);Tab. 6.1 | fonte primária Ambev | composição do gasto não detalhada (premissa: gasto de manutenção - material/serviço) | real informado = soma sem Secador de Bagaço (1.274.663) | soma completa = 1.318.031
+Gasto planejado;73485;R$;jan/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;99723;R$;jan/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;119806;R$;fev/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;111542;R$;fev/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;121745;R$;mar/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;114553;R$;mar/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;77233;R$;abr/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;82964;R$;abr/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;115843;R$;mai/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;112731;R$;mai/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;105846;R$;jun/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;99875;R$;jun/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado;126987;R$;jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto real;124596;R$;jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);Tab. 7.1
+Gasto planejado - soma;740945;R$;jan-jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);cálculo nosso
+Gasto real - soma;745984;R$;jan-jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);cálculo nosso | real/planejado = 100,7%
+Real / planejado;135,7;%;jan/2022;Packaging 501 (L501);Gois e Ribeiro 2022;27 (PDF 38);cálculo nosso | texto: 'despesa superior a 30% do orçamento'
+Real / planejado;96,8;%;fev-jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);cálculo nosso (646.261/667.460)
+Gasto real anualizado (estimativa);1278830;R$/ano;base jan-jul/2022;Packaging 501 (L501);Gois e Ribeiro 2022;33 (PDF 44);extrapolação nossa: 745.984 x 12/7 | premissa - não é dado da fonte
+Gasto planejado anualizado (estimativa);15696972;R$/ano;base jan/2022;Cervejaria (todas as áreas);Gois e Ribeiro 2022;27 (PDF 38);extrapolação nossa: 1.308.081 x 12 | um único mês - baixa confiança

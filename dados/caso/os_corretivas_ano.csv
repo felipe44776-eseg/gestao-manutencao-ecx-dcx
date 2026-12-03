@@ -1,0 +1,9 @@
+﻿indicador;valor;unidade;periodo;escopo;fonte;pagina;observacao
+OS corretivas;612;ordens;2018;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;23 (PDF 34);lido de figura (rótulo de dado legível) | Fig. 5.1 | fonte primária SAP Ambev
+OS corretivas;678;ordens;2019;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;23 (PDF 34);lido de figura (rótulo de dado legível) | Fig. 5.1 | fonte primária SAP Ambev
+OS corretivas;1047;ordens;2020;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;23 (PDF 34);lido de figura (rótulo de dado legível) | Fig. 5.1 | fonte primária SAP Ambev | pandemia
+OS corretivas;996;ordens;2021;L501 (garrafa retornável 1 L);Gois e Ribeiro 2022;23 (PDF 34);lido de figura (rótulo de dado legível) | Fig. 5.1 | fonte primária SAP Ambev | pandemia
+Variação OS corretivas 2020 x 2019;54,4;%;2019-2020;L501;Gois e Ribeiro 2022;23-24 (PDF 34-35);cálculo nosso | texto diz 'aumento de mais de 50%'
+Variação média 2020-21 x média 2018-19;58,4;%;2018-2021;L501;Gois e Ribeiro 2022;23-24 (PDF 34-35);cálculo nosso (2043/1290)
+Média mensal OS corretivas;51;ordens/mês;2018;L501;Gois e Ribeiro 2022;23 (PDF 34);cálculo nosso (612/12)
+Média mensal OS corretivas;87,25;ordens/mês;2020;L501;Gois e Ribeiro 2022;23 (PDF 34);cálculo nosso (1047/12)
