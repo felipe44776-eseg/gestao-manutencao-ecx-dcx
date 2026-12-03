@@ -12,5 +12,5 @@ A9;Retirada de caixas no virador e magazine;ECX;03:30;05:00;90;parceiro (terceir
 A10;Preventiva ECX: cabeçote, placas-guia, correias, lubrificação;ECX;03:30;05:30;120;2 técnicos;30;proposta
 A11;Limpeza da área ECX (em paralelo com A10, por setores);ECX;03:30;06:00;150;operadores;0;Medeiros p. 63 (180 min, reduzido por paralelismo)
 A12;Testes de partida ECX/DCX: sensores, intertravamentos, ciclo em vazio;ECX;05:30;05:50;20;técnico + operador;10;proposta
-A13;Fundo de linha e 5S;Geral;04:00;06:00;120;operadores;0;Medeiros p. 63
-A14;Abertura de notas e baixa das atividades no SAP;Geral;05:50;06:00;10;PCM;0;Medeiros p. 63 (proposta: no fim de cada bloco)
+A13;Fundo de linha (5S e lubrificação centralizada em paralelo);Geral;04:00;06:00;120;operadores;0;"Medeiros p. 63 (fundo de linha 120 min; 5S e lubrificação centralizada, 30 min cada, por outra equipe)"
+A14;Abertura de notas e baixa das atividades no SAP;Geral;05:50;06:00;10;PCM;0;"proposta (Medeiros p. 63 prevê 30 min no fim de cada bloco; baixa feita ao longo da parada)"

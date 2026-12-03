@@ -330,8 +330,8 @@ ATIV = [
     ("A10", "Preventiva ECX: cabeçote, placas-guia, correias, lubrificação", "ECX", "ECX", 120, "2 técnicos", "proposta"),
     ("A11", "Limpeza da área ECX (em paralelo com A10, por setores)", "ECX", "ECX", 150, "operadores", "Medeiros p. 63 (180 min, reduzido por paralelismo)"),
     ("A12", "Testes de partida ECX/DCX: sensores, intertravamentos, ciclo em vazio", "ECX", "A10", 20, "técnico + operador", "proposta"),
-    ("A13", "Fundo de linha e 5S", "Geral", "PL", 120, "operadores", "Medeiros p. 63"),
-    ("A14", "Abertura de notas e baixa das atividades no SAP", "Geral", "A12", 10, "PCM", "Medeiros p. 63 (proposta: no fim de cada bloco)"),
+    ("A13", "Fundo de linha (5S e lubrificação centralizada em paralelo)", "Geral", "PL", 120, "operadores", "Medeiros p. 63 (fundo de linha 120 min; 5S e lubrificação centralizada, 30 min cada, por outra equipe)"),
+    ("A14", "Abertura de notas e baixa das atividades no SAP", "Geral", "A12", 10, "PCM", "proposta (Medeiros p. 63 prevê 30 min no fim de cada bloco; baixa feita ao longo da parada)"),
 ]
 ini, fim_, linhas_g = {}, {}, []
 for aid, nome, area, dep, dur, eq, orig in ATIV:
@@ -352,10 +352,10 @@ IND = [
     ("OAE da linha", "%", "45,86", "≥ 48,9 (+3 p.p.)", "Santos (2008): 43,32%; classe mundial: 85%", "Diário"),
     ("MTBF da linha", "h", "1,63", "≥ 2,0", "Cintra (2023): 4,88 → 9,98 h", "Mensal"),
     ("MTTR da linha", "min", "26,36", "≤ 20", "Cintra (2023): 26,82 → 15,72 min", "Mensal"),
-    ("Execução do plano (MPA)", "%", "67,69 (jan/22) → 98,4 (jul/22)", "≥ 95", "Gois e Ribeiro (2022); A03 p16", "Semanal"),
+    ("Execução do plano (MPA)", "%", "67,69 (jan/22) → 98,4 (jul/22)", "≥ 95 (meta do grupo)", "Gois e Ribeiro (2022): 98,4% em jul/22; indicador listado na A03 p16", "Semanal"),
     ("Execução do CIL", "%", "98,65", "≥ 90 (manter)", "Meta da planta (Medeiros, 2025)", "Semanal"),
-    ("Backlog de manutenção", "semanas", "não medido", "≤ 2", "Kardec e Nascif (2009)", "Semanal"),
-    ("Real / planejado do orçamento", "%", "135,7 (jan/22); 96,8 (fev–jul/22)", "95–105", "A08 p19 (desvio nos dois sentidos)", "Mensal"),
+    ("Backlog de manutenção", "semanas", "sem valor publicado", "≤ 2 (meta do grupo)", "fórmula de Kardec e Nascif (2009)", "Semanal"),
+    ("Real / planejado do orçamento", "%", "135,7 (jan/22); 96,8 (fev–jul/22)", "95–105 (faixa do grupo)", "A08 p19: evitar desvio nos dois sentidos", "Mensal"),
     ("Custo de manutenção / faturamento", "%", f"{br(R['orcamento']['custo_fat_atual_pct_com_mo'], 2)} (estimado)", "monitorar", "ABRAMAN: 1,40% (A&B 2011), 4% (2017), 4,13% (Brasil)", "Anual"),
     ("Horas de treinamento por operador", "h/ano", "não medido", "≥ 26", "Ambev 2022: 26 h; ABTD: 24 h", "Anual"),
 ]

@@ -323,8 +323,8 @@
       "indicador": "Execução do plano (MPA)",
       "unidade": "%",
       "base": "67,69 (jan/22) → 98,4 (jul/22)",
-      "meta": "≥ 95",
-      "comparador": "Gois e Ribeiro (2022); A03 p16",
+      "meta": "≥ 95 (meta do grupo)",
+      "comparador": "Gois e Ribeiro (2022): 98,4% em jul/22; indicador listado na A03 p16",
       "frequencia": "Semanal"
     },
     {
@@ -338,17 +338,17 @@
     {
       "indicador": "Backlog de manutenção",
       "unidade": "semanas",
-      "base": "não medido",
-      "meta": "≤ 2",
-      "comparador": "Kardec e Nascif (2009)",
+      "base": "sem valor publicado",
+      "meta": "≤ 2 (meta do grupo)",
+      "comparador": "fórmula de Kardec e Nascif (2009)",
       "frequencia": "Semanal"
     },
     {
       "indicador": "Real / planejado do orçamento",
       "unidade": "%",
       "base": "135,7 (jan/22); 96,8 (fev–jul/22)",
-      "meta": "95–105",
-      "comparador": "A08 p19 (desvio nos dois sentidos)",
+      "meta": "95–105 (faixa do grupo)",
+      "comparador": "A08 p19: evitar desvio nos dois sentidos",
       "frequencia": "Mensal"
     },
     {
